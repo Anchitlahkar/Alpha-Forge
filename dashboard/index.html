@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-11-30</title>
+    <title>Alpha Forge &mdash; 2026-12-01</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,8 +354,8 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-11-30</b><br>
-            5 of 5 cleared
+            <b>2026-12-01</b><br>
+            5 of 6 cleared
         </div>
     </header>
 
@@ -365,7 +365,7 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>BaseRSI for Vision-Language Model Self-Improvement</h2>
+            <h2>EmbodiedExploreGym for MLLM Embodied Tasks</h2>
             <div class="score">8.45<small>Ranked</small></div>
         </div>
 
@@ -379,29 +379,29 @@
              &middot; signal 8.0/10
         </p>
 
-        <p class="deck">BaseRSI introduces a method for vision-language models to recursively improve their own weights through training-free, block-wise edits, effectively internalizing external 'harness' improvements directly into the model architecture.</p>
+        <p class="deck">Researchers introduced EmbodiedExploreGym, a 3D benchmark designed to evaluate multimodal large language models (MLLMs) on complex embodied tasks. The study highlights that long-term memory and effective cross-stage coordination are crucial for success in these tasks.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Models can improve their own weights without needing full retraining. This could lead to more adaptable and efficient AI systems.</p>
+            <p>Better benchmarks for embodied AI will accelerate the development of agents that can plan and interact in complex real-world environments. This impacts future AI systems.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>BaseRSI is a new method for Recursive Harness Internalization, where a base model improves its external harness and then writes those additions into its own weights.</li><li>The method uses training-free edits, guided by activation differences at each transformer block.</li><li>ReGap supervises each transformer block with the high-dimensional activation difference the harness makes.</li><li>ReKey is an algorithm that writes this signal by regression into a few key-value neurons of every block.</li><li>The base model performs all recursion roles using only forward passes, and edits compose in one checkpoint without refitting.</li></ul>
+            <ul><li>EmbodiedExploreGym is a configurable 3D interactive environment built on UnrealZoo for evaluating embodied tasks.</li><li>It provides first-person observations and a unified tool interface for task planning.</li><li>The benchmark, EmbodiedExploreBench, includes 307 validated tasks across 12 types in 11 indoor and outdoor scenes.</li><li>Evaluation of 12 MLLMs showed Gemini-4-Argon completed 67.43% of tasks.</li><li>Long-term memory distinguishes model performance. Coordinating execution across task stages is important.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Clone the `https://github.com/beita6969/BaseRSI` repository.</li><li>Visit the project page at `https://beita6969.github.io/BaseRSI/` to watch the 93-second film.</li><li>Look up the authors, including Mingda Zhang, from the Chinese University of Hong Kong, Shenzhen.</li><li>Check the edited checkpoint at `https://huggingface.co/beita6969/BaseRSI-27B`.</li></ul>
+            <ul><li>Read the paper arxiv:2611.36464 to understand the benchmark's design.</li><li>Clone the GitHub repository at NJU-LINK/EmbodiedExploreGym to explore the environment and tasks.</li><li>Look up Gemini-4-Argon to see its architecture and capabilities.</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2611.24578" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://huggingface.co/papers/2611.36464" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -410,31 +410,31 @@
     <section class="band">
         
         <article class="band-item">
-            <div class="band-score">7.75</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2611.35081" target="_blank" rel="noopener">EponaX World-Action Model for Autonomous Driving</a></h3>
+            <div class="band-score">8.45</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2611.38132" target="_blank" rel="noopener">Skill-Venus Framework for LLM Agent Skill Search</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
                 
             </p>
             <div class="story-body">
-                <p>EponaX is a novel world-action model designed for autonomous driving, capable of efficiently processing multi-camera data and long-horizon dynamics. It predicts future scene changes and generates driving actions, demonstrating low intervention rates in real-world tests.</p>
+                <p>Skill-Venus is an open-source framework enabling LLM agents to autonomously search for and load necessary skills during task execution. Utilizing a meta-skill and a new training pipeline, it improves task scores by 6.3% and reduces skill search calls by 26.4%.</p>
                 
-                <ul><li>EponaX is a world-action model designed for autonomous driving.</li><li>It addresses challenges in processing multi-camera context and long-horizon dynamics within onboard computation limits.</li><li>The model preserves fine-grained visual evidence and compresses surround observations into a compact multi-view representation.</li></ul>
+                <ul><li>Skill-Venus is an open-source framework for agent-oriented skill search.</li><li>It allows LLM agents to autonomously search for and load skills on demand during task execution.</li><li>The framework uses a 'skill-search meta-skill' for agents to formulate queries and select skills.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
-            <div class="band-score">7.67</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2611.36088" target="_blank" rel="noopener">LongWM-Bench for Evaluating AI World Models</a></h3>
+            <div class="band-score">7.75</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2611.38800" target="_blank" rel="noopener">AAAWorld Benchmark for AI Game Generation</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
                 
             </p>
             <div class="story-body">
-                <p>LongWM-Bench is a new benchmark comprising 300 tasks designed to evaluate interactive AI world models over extended interaction periods (60-180 seconds). Research using this benchmark revealed that visual consistency does not guarantee reliability and that coherent scene evolution is a common weakness across 12 tested models.</p>
+                <p>Researchers introduced AAAWorld, a human-grounded benchmark of 1,001 games across 15 genres, to evaluate AI-generated games based on player experience. They found that player feedback significantly improves game quality more than automated reports, and current LLMs like GPT-6 Astra still produce games with low quality relative to human-made references.</p>
                 
-                <ul><li>LongWM-Bench evaluates interactive world models over extended rollouts, lasting 60-180 seconds.</li><li>The benchmark includes 300 tasks across two suites: sustained control and revisit memory.</li><li>It assesses visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses.</li></ul>
+                <ul><li>AAAWorld is a human-grounded benchmark for evaluating AI-generated games, featuring 1,001 reference games across 15 primary and 42 secondary genres.</li><li>It uses a 'play-before-judge' protocol, pairing gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), which is the percentage of quality achieved relative to a reference game.</li><li>The study collected 11,794 qualified evaluations from certified annotators across 979 playable versions, eight models, and five harnesses.</li></ul>
                 
             </div>
         </article>
@@ -449,17 +449,17 @@
         <div class="tail-row">
             <span class="tail-rank">7.67</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2611.37375" target="_blank" rel="noopener">LightDecision-1 Multimodal Decision Model</a>
-                <p>LightDecision-1 is a new family of open-vocabulary multimodal decision models (available in 4B and 27B parameters) that generate calibrated probability distributions for actions or answers in a single pass. It employs permutation-equivariant option scoring and reinforcement learning post-training, achieving strong results in embodied agent tasks.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2611.34821" target="_blank" rel="noopener">Parameter Revisit in Mixture-of-Experts (MoE) Architectures</a>
+                <p>Research on looped Mixture-of-Experts (MoE) architectures indicates that parameter revisit provides little intrinsic benefit. Observed gains primarily stem from network shape, residual scaling, optimizer effects, and added compute. LoopTitan-Base is proposed as a stronger standard MoE baseline.</p>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">6.82</span>
+            <span class="tail-rank">7.67</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2611.32172" target="_blank" rel="noopener">MediaStormBench-CameraLog for Multimodal Model Evaluation</a>
-                <p>MediaStormBench-CameraLog is a new benchmark created to assess the ability of multimodal models to identify a camera's Log curve from video data without metadata. Initial findings indicate poor performance, with models often relying on scene priors rather than actual photometric information, highlighting a gap in their understanding of image properties.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2611.37452" target="_blank" rel="noopener">Temporal Grounding in Video Reasoning</a>
+                <p>Temporally Grounded Reasoning (TGR) models often underuse their predicted evidence spans. New benchmarks, a specific metric, and targeted training techniques have been developed to improve both the models' reliance on evidence and their overall accuracy in video reasoning tasks.</p>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
@@ -469,6 +469,19 @@
 
     
 
+    
+    <h2 class="rubric">Also cleared <span class="n">1</span></h2>
+    <section class="tail">
+        
+        <div class="tail-row">
+            <span class="tail-rank">7.52</span>
+            <span class="tail-title">
+                <a class="title-link" href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4" target="_blank" rel="noopener">Netflix's GlowNet for HDR Media Conversion</a>
+            </span>
+            <span class="tail-src">Netflix Tech Blog</span>
+        </div>
+        
+    </section>
     
 
     <h2 class="rubric">This week, joined up</h2>
@@ -480,13 +493,13 @@
         <span>
             
             14 feeds polled &middot; 11 answered &middot; 
-            5 analysed &middot; 
+            7 analysed &middot; 
             
-            5 on this page &middot; below signal 5 dropped
+            6 on this page &middot; below signal 5 dropped
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-11-30</span>
+        <span>Built 2026-12-01</span>
     </footer>
 
 </div>
