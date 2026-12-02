@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-01</title>
+    <title>Alpha Forge &mdash; 2026-12-02</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,7 +354,7 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-01</b><br>
+            <b>2026-12-02</b><br>
             5 of 6 cleared
         </div>
     </header>
@@ -365,7 +365,7 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>EmbodiedExploreGym for MLLM Embodied Tasks</h2>
+            <h2>Microsoft Research Agent Frameworks (Freehand and EnvOpt)</h2>
             <div class="score">8.45<small>Ranked</small></div>
         </div>
 
@@ -374,34 +374,34 @@
         <p class="credit">
             AI Research
              &middot; Hugging Face Papers
-            
-            
+             &middot; 2 Dec
+            <span class="old"> &middot; 365 days old</span>
              &middot; signal 8.0/10
         </p>
 
-        <p class="deck">Researchers introduced EmbodiedExploreGym, a 3D benchmark designed to evaluate multimodal large language models (MLLMs) on complex embodied tasks. The study highlights that long-term memory and effective cross-stage coordination are crucial for success in these tasks.</p>
+        <p class="deck">Microsoft Research introduced new agent frameworks, including Freehand, an agent harness that delegates workflow decisions to the model, and EnvOpt, a framework for turning training feedback into executable environments and verifiers.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Better benchmarks for embodied AI will accelerate the development of agents that can plan and interact in complex real-world environments. This impacts future AI systems.</p>
+            <p>Preset workflows and fixed timeouts restrict frontier models from operating at peak efficiency. Removing these constraints yields faster, cheaper, and more accurate task execution.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>EmbodiedExploreGym is a configurable 3D interactive environment built on UnrealZoo for evaluating embodied tasks.</li><li>It provides first-person observations and a unified tool interface for task planning.</li><li>The benchmark, EmbodiedExploreBench, includes 307 validated tasks across 12 types in 11 indoor and outdoor scenes.</li><li>Evaluation of 12 MLLMs showed Gemini-4-Argon completed 67.43% of tasks.</li><li>Long-term memory distinguishes model performance. Coordinating execution across task stages is important.</li></ul>
+            <ul><li>Freehand uses a 200-word runtime prompt, a single bash tool, an editable conversation history, and a performance meter.</li><li>It outperformed first-party harnesses like Codex, Claude Code, and Gemini CLI across 11 settings by 5.1 points on average.</li><li>First-party harnesses still outperform Freehand when running lower-tier models.</li><li>Freehand is open source under the MIT license on GitHub.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Read the paper arxiv:2611.36464 to understand the benchmark's design.</li><li>Clone the GitHub repository at NJU-LINK/EmbodiedExploreGym to explore the environment and tasks.</li><li>Look up Gemini-4-Argon to see its architecture and capabilities.</li></ul>
+            <ul><li>Clone the repository using git clone https://github.com/microsoft/FreeHand</li><li>Read the research paper at https://arxiv.org/abs/2612.02442</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2611.36464" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://huggingface.co/papers/2612.02442" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -411,30 +411,30 @@
         
         <article class="band-item">
             <div class="band-score">8.45</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2611.38132" target="_blank" rel="noopener">Skill-Venus Framework for LLM Agent Skill Search</a></h3>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.02084" target="_blank" rel="noopener">Sage-Interaction Omni-Model</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                
+                <span class="old"> &middot; 730d old</span>
             </p>
             <div class="story-body">
-                <p>Skill-Venus is an open-source framework enabling LLM agents to autonomously search for and load necessary skills during task execution. Utilizing a meta-skill and a new training pipeline, it improves task scores by 6.3% and reduces skill search calls by 26.4%.</p>
+                <p>Shanghai AI Laboratory released Sage-Interaction, a real-time audio-video omni-model combining full-duplex speech communication with asynchronous task delegation.</p>
                 
-                <ul><li>Skill-Venus is an open-source framework for agent-oriented skill search.</li><li>It allows LLM agents to autonomously search for and load skills on demand during task execution.</li><li>The framework uses a 'skill-search meta-skill' for agents to formulate queries and select skills.</li></ul>
+                <ul><li>Sage-Interaction achieves an aggregate score of 80.73 on FD-Bench V1.5 with a turn-taking latency of 1.29 seconds.</li><li>The model uses asymmetric audio-video supervision to handle denser audio signals and sparser video frames.</li><li>A frontend handles real-time conversation while asynchronously delegating longer calculations to a backend.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
-            <div class="band-score">7.75</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2611.38800" target="_blank" rel="noopener">AAAWorld Benchmark for AI Game Generation</a></h3>
+            <div class="band-score">8.38</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.02428" target="_blank" rel="noopener">Video Models as Generative Renderers</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                
+                <span class="old"> &middot; 365d old</span>
             </p>
             <div class="story-body">
-                <p>Researchers introduced AAAWorld, a human-grounded benchmark of 1,001 games across 15 genres, to evaluate AI-generated games based on player experience. They found that player feedback significantly improves game quality more than automated reports, and current LLMs like GPT-6 Astra still produce games with low quality relative to human-made references.</p>
+                <p>A comprehensive new survey analyzing 347 works and 72 systems categorizes video models as generative renderers utilizing explicit text, image, and spatial proxy inputs.</p>
                 
-                <ul><li>AAAWorld is a human-grounded benchmark for evaluating AI-generated games, featuring 1,001 reference games across 15 primary and 42 secondary genres.</li><li>It uses a 'play-before-judge' protocol, pairing gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), which is the percentage of quality achieved relative to a reference game.</li><li>The study collected 11,794 qualified evaluations from certified annotators across 979 playable versions, eight models, and five harnesses.</li></ul>
+                <ul><li>External inputs are organized into a specification ladder ranging from tier 0 text prompts to tier 3 structured proxies.</li><li>Modern systems separate what a video contains from how it unfolds by using upstream programmatic state or simulation.</li><li>The survey reviews 30 benchmarks across 82 pages to evaluate adherence and streaming capabilities.</li></ul>
                 
             </div>
         </article>
@@ -447,21 +447,21 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">7.67</span>
+            <span class="tail-rank">8.38</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2611.34821" target="_blank" rel="noopener">Parameter Revisit in Mixture-of-Experts (MoE) Architectures</a>
-                <p>Research on looped Mixture-of-Experts (MoE) architectures indicates that parameter revisit provides little intrinsic benefit. Observed gains primarily stem from network shape, residual scaling, optimizer effects, and added compute. LoopTitan-Base is proposed as a stronger standard MoE baseline.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.02431" target="_blank" rel="noopener">EvalOpt for Open-Ended Tasks</a>
+                <p>EvalOpt evolves task evaluators for open-ended tasks using human feedback and fixed base-model weights via disagreement-based preference mining and depth-first search.</p>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">7.67</span>
+            <span class="tail-rank">5.92</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2611.37452" target="_blank" rel="noopener">Temporal Grounding in Video Reasoning</a>
-                <p>Temporally Grounded Reasoning (TGR) models often underuse their predicted evidence spans. New benchmarks, a specific metric, and targeted training techniques have been developed to improve both the models' reliance on evidence and their overall accuracy in video reasoning tasks.</p>
+                <a class="title-link" href="https://www.netinterest.co/p/bye-bye-buffett" target="_blank" rel="noopener">Warren Buffett's Evolution and Berkshire Hathaway</a>
+                <p>Warren Buffett wound down his investment partnership in 1969 to avoid external pressures, developing Berkshire Hathaway into a permanent capital vehicle driven by insurance float.</p>
             </span>
-            <span class="tail-src">Hugging Face Papers</span>
+            <span class="tail-src">Net Interest</span>
         </div>
         
     </section>
@@ -474,11 +474,11 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">7.52</span>
+            <span class="tail-rank">5.15</span>
             <span class="tail-title">
-                <a class="title-link" href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4" target="_blank" rel="noopener">Netflix's GlowNet for HDR Media Conversion</a>
+                <a class="title-link" href="https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program" target="_blank" rel="noopener">Stripe Managed Stablecoin Card Program</a>
             </span>
-            <span class="tail-src">Netflix Tech Blog</span>
+            <span class="tail-src">Stripe Engineering</span>
         </div>
         
     </section>
@@ -493,13 +493,13 @@
         <span>
             
             14 feeds polled &middot; 11 answered &middot; 
-            7 analysed &middot; 
+            8 analysed &middot; 
             
             6 on this page &middot; below signal 5 dropped
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-01</span>
+        <span>Built 2026-12-02</span>
     </footer>
 
 </div>
