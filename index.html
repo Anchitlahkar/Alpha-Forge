@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-02</title>
+    <title>Alpha Forge &mdash; 2026-12-04</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,7 +354,7 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-02</b><br>
+            <b>2026-12-04</b><br>
             5 of 6 cleared
         </div>
     </header>
@@ -365,8 +365,8 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>Microsoft Research Agent Frameworks (Freehand and EnvOpt)</h2>
-            <div class="score">8.45<small>Ranked</small></div>
+            <h2>EmbodiVerse Benchmark Launch</h2>
+            <div class="score">8.38<small>Ranked</small></div>
         </div>
 
         <div class="lead-rule"></div>
@@ -374,34 +374,34 @@
         <p class="credit">
             AI Research
              &middot; Hugging Face Papers
-             &middot; 2 Dec
-            <span class="old"> &middot; 365 days old</span>
+             &middot; 3 Dec
+            <span class="old"> &middot; 366 days old</span>
              &middot; signal 8.0/10
         </p>
 
-        <p class="deck">Microsoft Research introduced new agent frameworks, including Freehand, an agent harness that delegates workflow decisions to the model, and EnvOpt, a framework for turning training feedback into executable environments and verifiers.</p>
+        <p class="deck">EmbodiVerse has been introduced as a large-scale benchmark featuring 1,000 tasks across 143 robotic embodiments to evaluate physical AI under sensor and actuator faults.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Preset workflows and fixed timeouts restrict frontier models from operating at peak efficiency. Removing these constraints yields faster, cheaper, and more accurate task execution.</p>
+            <p>Evaluating robotics models on varied morphologies and disruptive conditions reveals how foundation models handle real-world physical anomalies. Without standardized multi-embodiment testing, progress on physical intelligence remains fragmented across narrow hardware platforms.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>Freehand uses a 200-word runtime prompt, a single bash tool, an editable conversation history, and a performance meter.</li><li>It outperformed first-party harnesses like Codex, Claude Code, and Gemini CLI across 11 settings by 5.1 points on average.</li><li>First-party harnesses still outperform Freehand when running lower-tier models.</li><li>Freehand is open source under the MIT license on GitHub.</li></ul>
+            <ul><li>The benchmark includes 1,000 tasks spanning 143 distinct robotic embodiments.</li><li>It evaluates performance under sensor faults, actuator faults, and missing configuration data.</li><li>Frontier foundation models show emerging embodiment awareness but still struggle with precise contact control and continuous dynamic stabilization.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Clone the repository using git clone https://github.com/microsoft/FreeHand</li><li>Read the research paper at https://arxiv.org/abs/2612.02442</li></ul>
+            <ul><li>Clone the repository at https://github.com/MirroS-Lab/EmbodiVerse</li><li>Read paper 2612.04362 on arXiv</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2612.02442" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://huggingface.co/papers/2612.04362" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -410,31 +410,31 @@
     <section class="band">
         
         <article class="band-item">
-            <div class="band-score">8.45</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.02084" target="_blank" rel="noopener">Sage-Interaction Omni-Model</a></h3>
+            <div class="band-score">8.38</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.03216" target="_blank" rel="noopener">Native Pixel-Space Multimodal Models (Beers and WeGen2)</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 730d old</span>
+                <span class="old"> &middot; 366d old</span>
             </p>
             <div class="story-body">
-                <p>Shanghai AI Laboratory released Sage-Interaction, a real-time audio-video omni-model combining full-duplex speech communication with asynchronous task delegation.</p>
+                <p>Recent advancements in multimodal models highlight pixel-space generation and editing. This includes 'Beers', a unified model preserving a pretrained vision-language model's visual encoder and language backbone, and Tencent's 'WeGen2', a 61 billion parameter model using an Asymmetrical Mixture-of-Transformers architecture for native pixel-space creation.</p>
                 
-                <ul><li>Sage-Interaction achieves an aggregate score of 80.73 on FD-Bench V1.5 with a turn-taking latency of 1.29 seconds.</li><li>The model uses asymmetric audio-video supervision to handle denser audio signals and sparser video frames.</li><li>A frontend handles real-time conversation while asynchronously delegating longer calculations to a backend.</li></ul>
+                <ul><li>Beers avoids independent diffusion backbones and auxiliary VAE representations.</li><li>It uses a Dimension Bottleneck inside a gated detail-residual pathway alongside three Transformer blocks in the pixel prediction head.</li><li>The training paradigm incorporates Masked Image Reconstruction and instruction-based editing.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
             <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.02428" target="_blank" rel="noopener">Video Models as Generative Renderers</a></h3>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.03900" target="_blank" rel="noopener">DiffusionPOND Online RL Framework</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 365d old</span>
+                
             </p>
             <div class="story-body">
-                <p>A comprehensive new survey analyzing 347 works and 72 systems categorizes video models as generative renderers utilizing explicit text, image, and spatial proxy inputs.</p>
+                <p>DiffusionPOND introduces an online reinforcement learning framework tailored for few-step diffusion and autoregressive models, utilizing positive and negative distribution matching over black-box rewards.</p>
                 
-                <ul><li>External inputs are organized into a specification ladder ranging from tier 0 text prompts to tier 3 structured proxies.</li><li>Modern systems separate what a video contains from how it unfolds by using upstream programmatic state or simulation.</li><li>The survey reviews 30 benchmarks across 82 pages to evaluate adherence and streaming capabilities.</li></ul>
+                <ul><li>DiffusionPOND eliminates reliance on fixed pretrained teachers, reward gradients, and explicit policy likelihoods.</li><li>The framework ranks rollouts into positive and negative distributions, matching online mixtures to the positive target.</li><li>In text-to-image RL at four function evaluations on SD3.5-M-Turbo, the method leads few-step baselines on six of seven metrics.</li></ul>
                 
             </div>
         </article>
@@ -447,21 +447,21 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">8.38</span>
+            <span class="tail-rank">7.67</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.02431" target="_blank" rel="noopener">EvalOpt for Open-Ended Tasks</a>
-                <p>EvalOpt evolves task evaluators for open-ended tasks using human feedback and fixed base-model weights via disagreement-based preference mining and depth-first search.</p>
+                <a class="title-link" href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener">Acceleration of Post-Quantum Cryptography Rollouts</a>
+                <p>Major tech and financial companies are accelerating their transition to post-quantum cryptography in response to faster-than-expected AI-driven progress in quantum research. Cloudflare has advanced its full adoption deadline to 2027, while Stripe has scheduled post-quantum key exchange support across its API and dashboard for December 31, 2026.</p>
             </span>
-            <span class="tail-src">Hugging Face Papers</span>
+            <span class="tail-src">Cloudflare Blog</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">5.92</span>
+            <span class="tail-rank">7.6</span>
             <span class="tail-title">
-                <a class="title-link" href="https://www.netinterest.co/p/bye-bye-buffett" target="_blank" rel="noopener">Warren Buffett's Evolution and Berkshire Hathaway</a>
-                <p>Warren Buffett wound down his investment partnership in 1969 to avoid external pressures, developing Berkshire Hathaway into a permanent capital vehicle driven by insurance float.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.04349" target="_blank" rel="noopener">Quartet4D MLLM 4D Understanding Framework</a>
+                <p>Researchers introduced Quartet4D to enhance 4D multimodal language model understanding by leveraging question-aligned relative trajectories instead of traditional world coordinates.</p>
             </span>
-            <span class="tail-src">Net Interest</span>
+            <span class="tail-src">Hugging Face Papers</span>
         </div>
         
     </section>
@@ -474,11 +474,11 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">5.15</span>
+            <span class="tail-rank">5.82</span>
             <span class="tail-title">
-                <a class="title-link" href="https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program" target="_blank" rel="noopener">Stripe Managed Stablecoin Card Program</a>
+                <a class="title-link" href="https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/" target="_blank" rel="noopener">AI Impact on Amazon's Writing Culture</a>
             </span>
-            <span class="tail-src">Stripe Engineering</span>
+            <span class="tail-src">Pragmatic Engineer</span>
         </div>
         
     </section>
@@ -499,7 +499,7 @@
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-02</span>
+        <span>Built 2026-12-04</span>
     </footer>
 
 </div>
