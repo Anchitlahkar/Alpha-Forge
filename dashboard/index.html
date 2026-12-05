@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-04</title>
+    <title>Alpha Forge &mdash; 2026-12-05</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,8 +354,8 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-04</b><br>
-            5 of 6 cleared
+            <b>2026-12-05</b><br>
+            5 of 5 cleared
         </div>
     </header>
 
@@ -365,8 +365,8 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>EmbodiVerse Benchmark Launch</h2>
-            <div class="score">8.38<small>Ranked</small></div>
+            <h2>Recurloop Transformer Architecture</h2>
+            <div class="score">8.45<small>Ranked</small></div>
         </div>
 
         <div class="lead-rule"></div>
@@ -374,34 +374,34 @@
         <p class="credit">
             AI Research
              &middot; Hugging Face Papers
-             &middot; 3 Dec
-            <span class="old"> &middot; 366 days old</span>
+             &middot; 4 Dec
+            
              &middot; signal 8.0/10
         </p>
 
-        <p class="deck">EmbodiVerse has been introduced as a large-scale benchmark featuring 1,000 tasks across 143 robotic embodiments to evaluate physical AI under sensor and actuator faults.</p>
+        <p class="deck">The Recurloop Transformer combines vertical depth loops and horizontal cross-token loops using gated RMS-rescaled feedback and asymmetric two-stream multiplexing for improved parameter efficiency.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Evaluating robotics models on varied morphologies and disruptive conditions reveals how foundation models handle real-world physical anomalies. Without standardized multi-embodiment testing, progress on physical intelligence remains fragmented across narrow hardware platforms.</p>
+            <p>Combining vertical depth loops and horizontal cross-token state loops within a shared-weight backbone removes representational conflict via asymmetric two-stream multiplexing. This architecture delivers up to 2.39x FLOP efficiency and 1.85x training speedups.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>The benchmark includes 1,000 tasks spanning 143 distinct robotic embodiments.</li><li>It evaluates performance under sensor faults, actuator faults, and missing configuration data.</li><li>Frontier foundation models show emerging embodiment awareness but still struggle with precise contact control and continuous dynamic stabilization.</li></ul>
+            <ul><li>Recurloop combines vertical depth loops with horizontal cross-token loops in a shared-weight backbone.</li><li>The architecture uses gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule.</li><li>Across 113M to 1.3B parameters, Recurloop yields up to 2.39x FLOP efficiency and 1.85x H100 wall-clock training speedups.</li><li>The 1.3B model achieves 55.65% on the 10-task mean, outperforming Qwen3.5-2B-Base while using 1.9% of its FLOPs.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Clone the repository at https://github.com/MirroS-Lab/EmbodiVerse</li><li>Read paper 2612.04362 on arXiv</li></ul>
+            <ul><li>Run `hf papers read 2612.03907` in your agent CLI.</li><li>Clone the repository at github.com/zgcagi/Recurloop-1.3B to inspect the code.</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2612.04362" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://huggingface.co/papers/2612.03907" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -411,30 +411,30 @@
         
         <article class="band-item">
             <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.03216" target="_blank" rel="noopener">Native Pixel-Space Multimodal Models (Beers and WeGen2)</a></h3>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2611.41659" target="_blank" rel="noopener">ScreenSpot-Efficiency and GUI Grounding Benchmark</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 366d old</span>
+                <span class="old"> &middot; 731d old</span>
             </p>
             <div class="story-body">
-                <p>Recent advancements in multimodal models highlight pixel-space generation and editing. This includes 'Beers', a unified model preserving a pretrained vision-language model's visual encoder and language backbone, and Tencent's 'WeGen2', a 61 billion parameter model using an Asymmetrical Mixture-of-Transformers architecture for native pixel-space creation.</p>
+                <p>Researchers introduced ScreenSpot-Efficiency and the H-GATE metric to evaluate vision-language models against human-annotated tasks, finding that models still lag behind human efficiency on complex interfaces.</p>
                 
-                <ul><li>Beers avoids independent diffusion backbones and auxiliary VAE representations.</li><li>It uses a Dimension Bottleneck inside a gated detail-residual pathway alongside three Transformer blocks in the pixel prediction head.</li><li>The training paradigm incorporates Masked Image Reconstruction and instruction-based editing.</li></ul>
+                <ul><li>The new ScreenSpot-Efficiency benchmark includes 9,160 tasks across 36 scenarios on Windows, macOS, Ubuntu, iOS, iPadOS, and Android.</li><li>H-GATE scores model correctness and latency jointly against per-task human expert completion times on a 0 to 100 scale.</li><li>The top-performing model, Qwen3.5-397B-A17B running on an H200, achieves 43.0 H-GATE and 42.2% accuracy, compared to human experts at 66.2 and 99.0%.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
             <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.03900" target="_blank" rel="noopener">DiffusionPOND Online RL Framework</a></h3>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.05086" target="_blank" rel="noopener">Seoul World Model 2 City Simulation</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                
+                <span class="old"> &middot; 731d old</span>
             </p>
             <div class="story-body">
-                <p>DiffusionPOND introduces an online reinforcement learning framework tailored for few-step diffusion and autoregressive models, utilizing positive and negative distribution matching over black-box rewards.</p>
+                <p>NAVER AI Lab introduced Seoul World Model 2, an agentic simulator capable of translating text queries into multi-altitude video scenarios of real cities using geospatial records.</p>
                 
-                <ul><li>DiffusionPOND eliminates reliance on fixed pretrained teachers, reward gradients, and explicit policy likelihoods.</li><li>The framework ranks rollouts into positive and negative distributions, matching online mixtures to the positive target.</li><li>In text-to-image RL at four function evaluations on SD3.5-M-Turbo, the method leads few-step baselines on six of seven metrics.</li></ul>
+                <ul><li>Seoul World Model 2 uses an agentic workflow to extract terrain and building records from natural-language queries, planning camera routes across different altitudes.</li><li>The model edits retrieved reference images into simulation drafts and synthesizes dynamic video while preserving the surrounding cityscape.</li><li>It is trained jointly on aerial and street-level videos with normalized camera motion, reducing street-level FVD by 27.3% and aerial camera error by 65.9% compared to its predecessor.</li></ul>
                 
             </div>
         </article>
@@ -447,19 +447,19 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">7.67</span>
+            <span class="tail-rank">8.38</span>
             <span class="tail-title">
-                <a class="title-link" href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener">Acceleration of Post-Quantum Cryptography Rollouts</a>
-                <p>Major tech and financial companies are accelerating their transition to post-quantum cryptography in response to faster-than-expected AI-driven progress in quantum research. Cloudflare has advanced its full adoption deadline to 2027, while Stripe has scheduled post-quantum key exchange support across its API and dashboard for December 31, 2026.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.06322" target="_blank" rel="noopener">Agentic Geometric Perception</a>
+                <p>A novel AI agent approach handles geometric perception tasks at test time by writing and executing sample-specific programs without requiring task-specific training.</p>
             </span>
-            <span class="tail-src">Cloudflare Blog</span>
+            <span class="tail-src">Hugging Face Papers</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">7.6</span>
+            <span class="tail-rank">7.67</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.04349" target="_blank" rel="noopener">Quartet4D MLLM 4D Understanding Framework</a>
-                <p>Researchers introduced Quartet4D to enhance 4D multimodal language model understanding by leveraging question-aligned relative trajectories instead of traditional world coordinates.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.00725" target="_blank" rel="noopener">PuzzleMixEscape 3D Multimodal Agent Benchmark</a>
+                <p>PuzzleMixEscape, a 3D escape-room benchmark, demonstrates that frontier multimodal models struggle with long-horizon exploration unless equipped with specialized memory architectures like CoordMem.</p>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
@@ -469,19 +469,6 @@
 
     
 
-    
-    <h2 class="rubric">Also cleared <span class="n">1</span></h2>
-    <section class="tail">
-        
-        <div class="tail-row">
-            <span class="tail-rank">5.82</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/" target="_blank" rel="noopener">AI Impact on Amazon's Writing Culture</a>
-            </span>
-            <span class="tail-src">Pragmatic Engineer</span>
-        </div>
-        
-    </section>
     
 
     <h2 class="rubric">This week, joined up</h2>
@@ -493,13 +480,13 @@
         <span>
             
             14 feeds polled &middot; 11 answered &middot; 
-            8 analysed &middot; 
+            6 analysed &middot; 
             
-            6 on this page &middot; below signal 5 dropped
+            5 on this page &middot; below signal 5 dropped
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-04</span>
+        <span>Built 2026-12-05</span>
     </footer>
 
 </div>
