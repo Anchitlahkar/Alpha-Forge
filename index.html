@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-05</title>
+    <title>Alpha Forge &mdash; 2026-12-06</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,119 +354,15 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-05</b><br>
-            5 of 5 cleared
+            <b>2026-12-06</b><br>
+            0 of 0 cleared
         </div>
     </header>
 
     
 
     
-    
-    <article class="lead">
-        <div class="lead-head">
-            <h2>Recurloop Transformer Architecture</h2>
-            <div class="score">8.45<small>Ranked</small></div>
-        </div>
-
-        <div class="lead-rule"></div>
-
-        <p class="credit">
-            AI Research
-             &middot; Hugging Face Papers
-             &middot; 4 Dec
-            
-             &middot; signal 8.0/10
-        </p>
-
-        <p class="deck">The Recurloop Transformer combines vertical depth loops and horizontal cross-token loops using gated RMS-rescaled feedback and asymmetric two-stream multiplexing for improved parameter efficiency.</p>
-
-        <div class="story-body">
-            
-            <h4>So what</h4>
-            <p>Combining vertical depth loops and horizontal cross-token state loops within a shared-weight backbone removes representational conflict via asymmetric two-stream multiplexing. This architecture delivers up to 2.39x FLOP efficiency and 1.85x training speedups.</p>
-            
-
-            
-            <h4>Key points</h4>
-            <ul><li>Recurloop combines vertical depth loops with horizontal cross-token loops in a shared-weight backbone.</li><li>The architecture uses gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule.</li><li>Across 113M to 1.3B parameters, Recurloop yields up to 2.39x FLOP efficiency and 1.85x H100 wall-clock training speedups.</li><li>The 1.3B model achieves 55.65% on the 10-task mean, outperforming Qwen3.5-2B-Base while using 1.9% of its FLOPs.</li></ul>
-            
-
-            
-            <h4>Worth doing</h4>
-            <ul><li>Run `hf papers read 2612.03907` in your agent CLI.</li><li>Clone the repository at github.com/zgcagi/Recurloop-1.3B to inspect the code.</li></ul>
-            
-
-            
-        </div>
-
-        
-        <a class="read" href="https://huggingface.co/papers/2612.03907" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
-        
-    </article>
-
-    
-    
-    <section class="band">
-        
-        <article class="band-item">
-            <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2611.41659" target="_blank" rel="noopener">ScreenSpot-Efficiency and GUI Grounding Benchmark</a></h3>
-            <p class="credit">
-                AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 731d old</span>
-            </p>
-            <div class="story-body">
-                <p>Researchers introduced ScreenSpot-Efficiency and the H-GATE metric to evaluate vision-language models against human-annotated tasks, finding that models still lag behind human efficiency on complex interfaces.</p>
-                
-                <ul><li>The new ScreenSpot-Efficiency benchmark includes 9,160 tasks across 36 scenarios on Windows, macOS, Ubuntu, iOS, iPadOS, and Android.</li><li>H-GATE scores model correctness and latency jointly against per-task human expert completion times on a 0 to 100 scale.</li><li>The top-performing model, Qwen3.5-397B-A17B running on an H200, achieves 43.0 H-GATE and 42.2% accuracy, compared to human experts at 66.2 and 99.0%.</li></ul>
-                
-            </div>
-        </article>
-        
-        <article class="band-item">
-            <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.05086" target="_blank" rel="noopener">Seoul World Model 2 City Simulation</a></h3>
-            <p class="credit">
-                AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 731d old</span>
-            </p>
-            <div class="story-body">
-                <p>NAVER AI Lab introduced Seoul World Model 2, an agentic simulator capable of translating text queries into multi-altitude video scenarios of real cities using geospatial records.</p>
-                
-                <ul><li>Seoul World Model 2 uses an agentic workflow to extract terrain and building records from natural-language queries, planning camera routes across different altitudes.</li><li>The model edits retrieved reference images into simulation drafts and synthesizes dynamic video while preserving the surrounding cityscape.</li><li>It is trained jointly on aerial and street-level videos with normalized camera motion, reducing street-level FVD by 27.3% and aerial camera error by 65.9% compared to its predecessor.</li></ul>
-                
-            </div>
-        </article>
-        
-    </section>
-    
-
-    
-    
-    <section class="tail">
-        
-        <div class="tail-row">
-            <span class="tail-rank">8.38</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.06322" target="_blank" rel="noopener">Agentic Geometric Perception</a>
-                <p>A novel AI agent approach handles geometric perception tasks at test time by writing and executing sample-specific programs without requiring task-specific training.</p>
-            </span>
-            <span class="tail-src">Hugging Face Papers</span>
-        </div>
-        
-        <div class="tail-row">
-            <span class="tail-rank">7.67</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.00725" target="_blank" rel="noopener">PuzzleMixEscape 3D Multimodal Agent Benchmark</a>
-                <p>PuzzleMixEscape, a 3D escape-room benchmark, demonstrates that frontier multimodal models struggle with long-horizon exploration unless equipped with specialized memory architectures like CoordMem.</p>
-            </span>
-            <span class="tail-src">Hugging Face Papers</span>
-        </div>
-        
-    </section>
-    
-
+    <p class="empty">Nothing cleared the signal filter, and there is no earlier brief on file to fall back to.</p>
     
 
     
@@ -480,13 +376,13 @@
         <span>
             
             14 feeds polled &middot; 11 answered &middot; 
-            6 analysed &middot; 
+            0 analysed &middot; 
             
-            5 on this page &middot; below signal 5 dropped
+            0 on this page &middot; below signal 5 dropped
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-05</span>
+        <span>Built 2026-12-06</span>
     </footer>
 
 </div>
