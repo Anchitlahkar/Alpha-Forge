@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-06</title>
+    <title>Alpha Forge &mdash; 2026-12-07</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,15 +354,119 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-06</b><br>
-            0 of 0 cleared
+            <b>2026-12-07</b><br>
+            5 of 5 cleared
         </div>
     </header>
 
     
 
     
-    <p class="empty">Nothing cleared the signal filter, and there is no earlier brief on file to fall back to.</p>
+    
+    <article class="lead">
+        <div class="lead-head">
+            <h2>ORGWorld AI Benchmarking</h2>
+            <div class="score">8.38<small>Ranked</small></div>
+        </div>
+
+        <div class="lead-rule"></div>
+
+        <p class="credit">
+            AI Research
+             &middot; Hugging Face Papers
+             &middot; 7 Dec
+            <span class="old"> &middot; 730 days old</span>
+             &middot; signal 8.0/10
+        </p>
+
+        <p class="deck">Researchers introduced ORGWorld, a benchmark designed to test AI agents across 56 simulated company environments, revealing that top models successfully manage only 69.6% of full workdays.</p>
+
+        <div class="story-body">
+            
+            <h4>So what</h4>
+            <p>Most models fail to execute multi-step organizational workflows without direct supervision. Closing this capability gap requires new evaluation suites that test cross-department coordination over extended periods.</p>
+            
+
+            
+            <h4>Key points</h4>
+            <ul><li>ORGWorld tests agents across 56 simulated company environments containing nine business systems and 15 colleagues.</li><li>A workday is marked as solved only when all responsibilities finish without any prohibited actions occurring.</li><li>Claude Fable 5.2 solves 69.6% of workdays while Gemini 4 Carbon solves 55.4%.</li><li>Thirteen out of 18 tested frontier models solve fewer than 20% of the simulated workdays.</li></ul>
+            
+
+            
+            <h4>Worth doing</h4>
+            <ul><li>Read the paper on arXiv under ID 2612.04464.</li><li>Run `hf papers read 2612.04464` in your terminal.</li></ul>
+            
+
+            
+        </div>
+
+        
+        <a class="read" href="https://huggingface.co/papers/2612.04464" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        
+    </article>
+
+    
+    
+    <section class="band">
+        
+        <article class="band-item">
+            <div class="band-score">8.38</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.07395" target="_blank" rel="noopener">MiniMax Sparse Attention 2</a></h3>
+            <p class="credit">
+                AI Research &middot; Hugging Face Papers
+                <span class="old"> &middot; 733d old</span>
+            </p>
+            <div class="story-body">
+                <p>MiniMax Sparse Attention 2 was introduced as a hardware-co-designed sparse attention mechanism utilizing a shared-KV multi-query attention main branch and a low-precision index branch to eliminate bottlenecks in long-context models.</p>
+                
+                <ul><li>Shared-KV MQA with expanded query heads and larger head dimensions elevates arithmetic intensity and amortizes softmax costs.</li><li>The index branch uses low-precision matrix multiplications and max reductions alongside learned softmax pooling for block scoring.</li><li>A 2-layer lookahead moves index scoring and key-value loading off the critical path to allow full KV-cache offloading during decoding.</li></ul>
+                
+            </div>
+        </article>
+        
+        <article class="band-item">
+            <div class="band-score">8.38</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.07628" target="_blank" rel="noopener">PokéWorld Video World Models</a></h3>
+            <p class="credit">
+                AI Research &middot; Hugging Face Papers
+                <span class="old"> &middot; 733d old</span>
+            </p>
+            <div class="story-body">
+                <p>Minhyuk Hwang, Joonghyuk Shin, and Jaesik Park introduced PokéWorld, a three-stage training method enabling video world models to maintain a consistent game state across hours of gameplay without requiring an emulator.</p>
+                
+                <ul><li>Standard training fails on long-context game logic over hours of play in Pokémon Emerald.</li><li>PokeLogic is a new benchmark constructed from gameplay annotated with program state to test input effects and history-dependent events.</li><li>The three-stage training recipe consists of pretraining on short clips, stateful training, and paired rollout training.</li></ul>
+                
+            </div>
+        </article>
+        
+    </section>
+    
+
+    
+    
+    <section class="tail">
+        
+        <div class="tail-row">
+            <span class="tail-rank">7.67</span>
+            <span class="tail-title">
+                <a class="title-link" href="https://huggingface.co/papers/2612.07890" target="_blank" rel="noopener">CodeV Video Generation</a>
+                <p>Tencent researchers presented CodeV, a novel framework combining agentic coding with diffusion models to significantly enhance consistency in video generation.</p>
+            </span>
+            <span class="tail-src">Hugging Face Papers</span>
+        </div>
+        
+        <div class="tail-row">
+            <span class="tail-rank">7.37</span>
+            <span class="tail-title">
+                <a class="title-link" href="https://huggingface.co/papers/2611.35062" target="_blank" rel="noopener">Zoooo-WM Social World Models</a>
+                <p>Researchers unveiled Zoooo-WM, a social world model integrating long-horizon social evolution, explicit state control, and multi-agent interaction to generate playable cinematic worlds.</p>
+            </span>
+            <span class="tail-src">Hugging Face Papers</span>
+        </div>
+        
+    </section>
+    
+
     
 
     
@@ -376,13 +480,13 @@
         <span>
             
             14 feeds polled &middot; 11 answered &middot; 
-            0 analysed &middot; 
+            5 analysed &middot; 
             
-            0 on this page &middot; below signal 5 dropped
+            5 on this page &middot; below signal 5 dropped
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-06</span>
+        <span>Built 2026-12-07</span>
     </footer>
 
 </div>
