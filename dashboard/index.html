@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-07</title>
+    <title>Alpha Forge &mdash; 2026-12-08</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,8 +354,8 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-07</b><br>
-            5 of 5 cleared
+            <b>2026-12-08</b><br>
+            5 of 6 cleared
         </div>
     </header>
 
@@ -365,8 +365,8 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>ORGWorld AI Benchmarking</h2>
-            <div class="score">8.38<small>Ranked</small></div>
+            <h2>ManyUp: Multi-View Any Feature Upsampling</h2>
+            <div class="score">8.45<small>Ranked</small></div>
         </div>
 
         <div class="lead-rule"></div>
@@ -374,34 +374,34 @@
         <p class="credit">
             AI Research
              &middot; Hugging Face Papers
-             &middot; 7 Dec
-            <span class="old"> &middot; 730 days old</span>
+             &middot; 4 Dec
+            <span class="old"> &middot; 734 days old</span>
              &middot; signal 8.0/10
         </p>
 
-        <p class="deck">Researchers introduced ORGWorld, a benchmark designed to test AI agents across 56 simulated company environments, revealing that top models successfully manage only 69.6% of full workdays.</p>
+        <p class="deck">KAIST researchers introduced ManyUp, a framework that upsamples and aggregates multi-view features from any frozen visual foundation model using dense 3D pointmaps as a geometric bridge.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Most models fail to execute multi-step organizational workflows without direct supervision. Closing this capability gap requires new evaluation suites that test cross-department coordination over extended periods.</p>
+            <p>Lifting 2D visual foundation model features to 3D geometry requires solving coarse patch resolution and cross-view consistency without retraining the base model. Dense 3D pointmaps bypass the scaling limits of all-to-all cross-view attention.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>ORGWorld tests agents across 56 simulated company environments containing nine business systems and 15 colleagues.</li><li>A workday is marked as solved only when all responsibilities finish without any prohibited actions occurring.</li><li>Claude Fable 5.2 solves 69.6% of workdays while Gemini 4 Carbon solves 55.4%.</li><li>Thirteen out of 18 tested frontier models solve fewer than 20% of the simulated workdays.</li></ul>
+            <ul><li>ManyUp replaces all-to-all cross-view attention with dense 3D pointmaps from geometric foundation models to bridge views.</li><li>The framework extends local 2D window attention to a multi-view 3D neighborhood where each pixel query attends to its K nearest 3D patches.</li><li>It generalizes zero-shot to unseen visual foundation models after being trained once.</li><li>It outperforms prior upsampling baselines on open-vocabulary segmentation and robot manipulation policy learning.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Read the paper on arXiv under ID 2612.04464.</li><li>Run `hf papers read 2612.04464` in your terminal.</li></ul>
+            <ul><li>Clone the repository at https://github.com/cvlab-kaist/ManyUp</li><li>Read arXiv paper 2612.10935</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2612.04464" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://huggingface.co/papers/2612.10935" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -411,30 +411,30 @@
         
         <article class="band-item">
             <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.07395" target="_blank" rel="noopener">MiniMax Sparse Attention 2</a></h3>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.05429" target="_blank" rel="noopener">Vidu S3 Real-Time Video Models</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 733d old</span>
+                
             </p>
             <div class="story-body">
-                <p>MiniMax Sparse Attention 2 was introduced as a hardware-co-designed sparse attention mechanism utilizing a shared-KV multi-query attention main branch and a low-precision index branch to eliminate bottlenecks in long-context models.</p>
+                <p>Tsinghua University researchers released Vidu S3, a family of mixture-of-experts models capable of real-time 1080p video generation, character interaction, video editing, and code-driven gaming on consumer GPUs.</p>
                 
-                <ul><li>Shared-KV MQA with expanded query heads and larger head dimensions elevates arithmetic intensity and amortizes softmax costs.</li><li>The index branch uses low-precision matrix multiplications and max reductions alongside learned softmax pooling for block scoring.</li><li>A 2-layer lookahead moves index scoring and key-value loading off the critical path to allow full KV-cache offloading during decoding.</li></ul>
+                <ul><li>Vidu S3 uses a mixture-of-experts backbone to output 1080p video in real time.</li><li>Vidu S3-Avatar generates character streams from speech, text, and visual inputs.</li><li>Vidu S3-Game uses agents to write code while rendering gameplay via a streaming video model.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
             <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.07628" target="_blank" rel="noopener">PokéWorld Video World Models</a></h3>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.11222" target="_blank" rel="noopener">Seoul Drive Model</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 733d old</span>
+                <span class="old"> &middot; 365d old</span>
             </p>
             <div class="story-body">
-                <p>Minhyuk Hwang, Joonghyuk Shin, and Jaesik Park introduced PokéWorld, a three-stage training method enabling video world models to maintain a consistent game state across hours of gameplay without requiring an emulator.</p>
+                <p>Seoul Drive Model couples city-scale traffic simulation with video generation to render consistent, programmable urban driving scenarios from natural-language prompts.</p>
                 
-                <ul><li>Standard training fails on long-context game logic over hours of play in Pokémon Emerald.</li><li>PokeLogic is a new benchmark constructed from gameplay annotated with program state to test input effects and history-dependent events.</li><li>The three-stage training recipe consists of pretraining on short clips, stateful training, and paired rollout training.</li></ul>
+                <ul><li>Seoul Drive Model pairs a city-scale traffic simulation with a video generator to ground both streets and traffic dynamics.</li><li>An LLM server agent translates natural language what-if requests into executable simulation programs.</li><li>Client agents drive surrounding vehicles by reacting strictly to local observations.</li></ul>
                 
             </div>
         </article>
@@ -447,10 +447,10 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">7.67</span>
+            <span class="tail-rank">8.22</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.07890" target="_blank" rel="noopener">CodeV Video Generation</a>
-                <p>Tencent researchers presented CodeV, a novel framework combining agentic coding with diffusion models to significantly enhance consistency in video generation.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.11007" target="_blank" rel="noopener">ReEmbody: Cross-Embodiment Robot Learning</a>
+                <p>A new framework called ReEmbody converts demonstration data from one robot type into training data for another robot without requiring real-world task collection.</p>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
@@ -458,8 +458,8 @@
         <div class="tail-row">
             <span class="tail-rank">7.37</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2611.35062" target="_blank" rel="noopener">Zoooo-WM Social World Models</a>
-                <p>Researchers unveiled Zoooo-WM, a social world model integrating long-horizon social evolution, explicit state control, and multi-agent interaction to generate playable cinematic worlds.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.05701" target="_blank" rel="noopener">Levels of Embodied Intelligence Framework for Robotics</a>
+                <p>Researchers proposed Levels of Embodied Intelligence, a six-tier framework ranging from programmed control to self-improving learning processes, after auditing 24 public systems and finding none met criteria for continuous autonomous capability growth.</p>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
@@ -470,6 +470,19 @@
     
 
     
+    <h2 class="rubric">Also cleared <span class="n">1</span></h2>
+    <section class="tail">
+        
+        <div class="tail-row">
+            <span class="tail-rank">6.77</span>
+            <span class="tail-title">
+                <a class="title-link" href="https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4" target="_blank" rel="noopener">Measuring Ad Impact on Netflix Using Live Auction Ghost Ads</a>
+            </span>
+            <span class="tail-src">Netflix Tech Blog</span>
+        </div>
+        
+    </section>
+    
 
     <h2 class="rubric">This week, joined up</h2>
     
@@ -479,14 +492,14 @@
     <footer class="colophon">
         <span>
             
-            14 feeds polled &middot; 11 answered &middot; 
-            5 analysed &middot; 
+            14 feeds polled &middot; 10 answered &middot; 
+            6 analysed &middot; 
             
-            5 on this page &middot; below signal 5 dropped
-            <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
+            6 on this page &middot; below signal 5 dropped
+            <br>No answer: Import AI, Quantum Zeitgeist, SemiAnalysis, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-07</span>
+        <span>Built 2026-12-08</span>
     </footer>
 
 </div>
