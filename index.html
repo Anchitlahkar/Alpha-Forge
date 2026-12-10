@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-09</title>
+    <title>Alpha Forge &mdash; 2026-12-10</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,7 +354,7 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-09</b><br>
+            <b>2026-12-10</b><br>
             5 of 7 cleared
         </div>
     </header>
@@ -365,8 +365,8 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>Armil AI Infrastructure Self-Improvement System</h2>
-            <div class="score">9.22<small>Ranked</small></div>
+            <h2>PsyPhys-Bench Vision-Language Models Evaluation</h2>
+            <div class="score">8.45<small>Ranked</small></div>
         </div>
 
         <div class="lead-rule"></div>
@@ -374,34 +374,34 @@
         <p class="credit">
             AI Research
              &middot; Hugging Face Papers
-             &middot; 9 Dec
+             &middot; 10 Dec
             <span class="old"> &middot; 365 days old</span>
-             &middot; signal 9.0/10
+             &middot; signal 8.0/10
         </p>
 
-        <p class="deck">Armil is a system that lets language models safely optimize their own execution stack across multiple rounds by pairing self-hosting with independent operator verification through Aritheia.</p>
+        <p class="deck">Evaluations of 31 vision-language models reveal they fail to perceive physiological signals like heart rate from faces because visual encoders discard temporal color variations.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Autonomous infrastructure optimization compounds performance gains across generations only when independent verification blocks silent numerical errors from corrupting the baseline. Without strict constraint checks, self-modifying execution stacks accept faulty kernels that degrade final validation loss.</p>
+            <p>Standard vision encoders suppress the subtle color changes required to measure heart rate and respiration. Fixing this requires explicit temporal comparison between frames before the language model processes the tokens.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>Armil enables verifiable recursive self-improvement, abbreviated as VRSI, where a self-hosted optimizer improves its own execution stack.</li><li>During testing, DeepSeek V4.1 Flash ran on and autonomously upgraded an eight-GPU stack across 11 versions while maintaining a 1-million-token context.</li><li>Inference throughput rose 10.17x to reach 766.51 correct answers per minute at concurrency 128.</li><li>Replay time across 128 optimization tasks dropped by 8.70x from 493.3 to 56.7 seconds.</li><li>Aritheia is an open-source computational integrity framework that prevents faulty backward kernels and compiled forms from passing promotion.</li></ul>
+            <ul><li>PsyPhys-Bench tests 31 models across 10,110 items from 21 datasets covering facial and physiological signals.</li><li>Models recognize emotion and eye state well above chance, but physiological estimates fail with correlation coefficients under 0.17.</li><li>A linear probe extracts heart rate from patch embeddings with 0.83 correlation, but projectors destroy the signal before it reaches the language model.</li><li>PsyPhys-VLM adds skin-color averaging and frame comparison to a 2B model, reducing heart rate error to 4.9 beats per minute on held-out data.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Clone github.com/INTOSYN/aritheia</li><li>Read paper 2612.11567 on arXiv</li></ul>
+            <ul><li>Clone the repository at github.com/FacePhys/PsyPhys-Bench to inspect the benchmark implementation.</li><li>Read the paper arXiv:2612.13820 to examine the visual encoder patch embedding analysis.</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2612.11567" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://huggingface.co/papers/2612.13820" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -410,31 +410,31 @@
     <section class="band">
         
         <article class="band-item">
-            <div class="band-score">9.07</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.12517" target="_blank" rel="noopener">Sophon-Realtime v2 Voice Models Architecture</a></h3>
+            <div class="band-score">8.45</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.11463" target="_blank" rel="noopener">CausalViT Causal Vision Encoder</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 365d old</span>
+                <span class="old"> &middot; 368d old</span>
             </p>
             <div class="story-body">
-                <p>Sophon-Realtime v2 uses an anchor-producer architecture to separate private reasoning from spoken output, raising Big Bench Audio accuracy to 97.6% with minimal added latency.</p>
+                <p>CausalViT is a native causal vision encoder that scales to millions of visual tokens using a 3:1 hybrid spatio-temporal backbone with constant O(1) history memory, paired with a PatchSelector that prunes 60% to 75% of visual tokens.</p>
                 
-                <ul><li>Sophon-Realtime v2 runs as a single 27B model on one GPU.</li><li>The producer handles private reasoning while the anchor speaks clause by clause.</li><li>A commitment policy stops the anchor from stating numbers or verdicts until the producer supports them.</li></ul>
+                <ul><li>Uses Kimi Delta Attention for long-range temporal context via a fixed-size recurrent state.</li><li>Uses Mixture-of-Time Attention for direct access to bounded recent neighborhoods over eight frames.</li><li>Pretrained in two stages on 20 billion image-text pairs, followed by 5 billion images and 1 million video hours.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
             <div class="band-score">8.45</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.09708" target="_blank" rel="noopener">ZGCM-1.5-27B Open Model Release</a></h3>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.13082" target="_blank" rel="noopener">OpticsLab LLM Agent Benchmark</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 365d old</span>
+                <span class="old"> &middot; 366d old</span>
             </p>
             <div class="story-body">
-                <p>Researchers released ZGCM-1.5-27B, an open 27B model trained via recursive self-improvement on failed tasks, achieving 3.23x faster training and 3.16x faster inference while exposing trade-offs in reasoning length.</p>
+                <p>OpticsLab is a new interactive benchmark simulating tabletop optics with six classes of real-world imperfections, revealing that even top language models pass only about half of the physical tasks.</p>
                 
-                <ul><li>ZGCM-1.5-27B is built from Qwen3.8-27B using Environment-Task RSI to convert model failures into executable tasks.</li><li>The model achieves 3.23x faster training and 3.16x faster MXFP4 inference through infrastructure optimizations.</li><li>Over-training on agent benchmarks induces excessive reasoning and redundant tool calls.</li></ul>
+                <ul><li>OpticsLab simulates geometric routing, wave propagation, light-matter interaction, and detection through a four-layer forward-physics engine.</li><li>The benchmark injects six real-world imperfections including fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and optical damage.</li><li>Claude Opus-5.5 passes roughly half of the tasks under strict calibration and scores zero when assembling complex setups from scratch.</li></ul>
                 
             </div>
         </article>
@@ -447,21 +447,21 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">8.45</span>
+            <span class="tail-rank">8.38</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.12838" target="_blank" rel="noopener">RSI-Exam 1.0 Benchmark Release</a>
-                <p>Researchers released RSI-Exam 1.0, a benchmark containing 80 tasks across six domains to test whether AI agents can improve working code such that gains hold on unseen inputs.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.15097" target="_blank" rel="noopener">Tencent WeMM-Embedding-Omni Release</a>
+                <p>Tencent released WeMM-Embedding-Omni, a family of universal omnimodal embedding models ranging from 0.9B to 35B parameters that map text, images, visual documents, audio, and video into a shared vector space.</p>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">8.38</span>
+            <span class="tail-rank">8.3</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.09310" target="_blank" rel="noopener">ECOS AI Self-Distillation Research</a>
-                <p>ECOS fixes collapse in reward-extrapolated on-policy self-distillation by using completion-level entropy flux to predict and recalibrate aggressive targets prior to model updates.</p>
+                <a class="title-link" href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/" target="_blank" rel="noopener">Cloudflare Scales Git Repositories</a>
+                <p>Cloudflare scaled its Artifacts product to 40 million Git repositories in 90 days by backing each repository with a Durable Object.</p>
             </span>
-            <span class="tail-src">Hugging Face Papers</span>
+            <span class="tail-src">Cloudflare Blog</span>
         </div>
         
     </section>
@@ -474,17 +474,17 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">7.37</span>
+            <span class="tail-rank">7.67</span>
             <span class="tail-title">
-                <a class="title-link" href="https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026" target="_blank" rel="noopener">OpenRouter AI Economy Analysis 2026</a>
+                <a class="title-link" href="https://huggingface.co/papers/2612.11844" target="_blank" rel="noopener">Coding2Anything Review of Coding Agent Systems</a>
             </span>
-            <span class="tail-src">Stripe Engineering</span>
+            <span class="tail-src">Hugging Face Papers</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">7.22</span>
+            <span class="tail-rank">7.37</span>
             <span class="tail-title">
-                <a class="title-link" href="https://blog.cloudflare.com/ai-discovery/" target="_blank" rel="noopener">Cloudflare AI Search Discovery Setting</a>
+                <a class="title-link" href="https://blog.cloudflare.com/introducing-cloud-workload-security/" target="_blank" rel="noopener">Cloudflare Cloud Workload Security Launch</a>
             </span>
             <span class="tail-src">Cloudflare Blog</span>
         </div>
@@ -501,13 +501,13 @@
         <span>
             
             14 feeds polled &middot; 11 answered &middot; 
-            7 analysed &middot; 
+            9 analysed &middot; 
             
             7 on this page &middot; below signal 5 dropped
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-09</span>
+        <span>Built 2026-12-10</span>
     </footer>
 
 </div>
