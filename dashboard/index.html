@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-10</title>
+    <title>Alpha Forge &mdash; 2026-12-11</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,7 +354,7 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-10</b><br>
+            <b>2026-12-11</b><br>
             5 of 7 cleared
         </div>
     </header>
@@ -365,8 +365,8 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>PsyPhys-Bench Vision-Language Models Evaluation</h2>
-            <div class="score">8.45<small>Ranked</small></div>
+            <h2>3D Coding Foundations and Surveys</h2>
+            <div class="score">8.38<small>Ranked</small></div>
         </div>
 
         <div class="lead-rule"></div>
@@ -374,34 +374,34 @@
         <p class="credit">
             AI Research
              &middot; Hugging Face Papers
-             &middot; 10 Dec
+             &middot; 11 Dec
             <span class="old"> &middot; 365 days old</span>
              &middot; signal 8.0/10
         </p>
 
-        <p class="deck">Evaluations of 31 vision-language models reveal they fail to perceive physiological signals like heart rate from faces because visual encoders discard temporal color variations.</p>
+        <p class="deck">A comprehensive survey compiles 500 methods and 71 benchmarks for 3D coding, which replaces static meshes with executable code for editing and simulation.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Standard vision encoders suppress the subtle color changes required to measure heart rate and respiration. Fixing this requires explicit temporal comparison between frames before the language model processes the tokens.</p>
+            <p>Meshes and neural radiance fields fail during editing or simulation because they lack explicit program structure. Representing spatial geometry as executable code enables deterministic verification and reliable manipulation by language agents.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>PsyPhys-Bench tests 31 models across 10,110 items from 21 datasets covering facial and physiological signals.</li><li>Models recognize emotion and eye state well above chance, but physiological estimates fail with correlation coefficients under 0.17.</li><li>A linear probe extracts heart rate from patch embeddings with 0.83 correlation, but projectors destroy the signal before it reaches the language model.</li><li>PsyPhys-VLM adds skin-color averaging and frame comparison to a 2B model, reducing heart rate error to 4.9 beats per minute on held-out data.</li></ul>
+            <ul><li>The survey organizes 500 plus works across eight executable ecosystems, ranging from parametric CAD to shaders and animation scripts.</li><li>Only 1 out of 71 audited benchmarks tests counterfactual edits on newly inferred code.</li><li>Multi-turn generation trajectories outperform single-turn outputs by 11.75 points.</li><li>Frontier multimodal large language models recover only 7.7 percent of physical parameters from video within a 20 percent tolerance.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Clone the repository at github.com/FacePhys/PsyPhys-Bench to inspect the benchmark implementation.</li><li>Read the paper arXiv:2612.13820 to examine the visual encoder patch embedding analysis.</li></ul>
+            <ul><li>Clone the repository at github.com/Halley-Lab/Awesome-3D-Coding.</li><li>Read the arXiv paper 2612.17181.</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2612.13820" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://huggingface.co/papers/2612.17181" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -410,31 +410,31 @@
     <section class="band">
         
         <article class="band-item">
-            <div class="band-score">8.45</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.11463" target="_blank" rel="noopener">CausalViT Causal Vision Encoder</a></h3>
+            <div class="band-score">8.22</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.14777" target="_blank" rel="noopener">Object Anchor Generative Video Rendering</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 368d old</span>
+                <span class="old"> &middot; 730d old</span>
             </p>
             <div class="story-body">
-                <p>CausalViT is a native causal vision encoder that scales to millions of visual tokens using a 3:1 hybrid spatio-temporal backbone with constant O(1) history memory, paired with a PatchSelector that prunes 60% to 75% of visual tokens.</p>
+                <p>Object Anchor introduces InstRoPE to track instance identity and camera transforms for consistent generative video rendering.</p>
                 
-                <ul><li>Uses Kimi Delta Attention for long-range temporal context via a fixed-size recurrent state.</li><li>Uses Mixture-of-Time Attention for direct access to bounded recent neighborhoods over eight frames.</li><li>Pretrained in two stages on 20 billion image-text pairs, followed by 5 billion images and 1 million video hours.</li></ul>
+                <ul><li>Object Anchor uses InstRoPE to extend rotary position embeddings with instance identity and 6-DoF camera-to-anchor transforms.</li><li>HyperScene is a newly constructed dataset featuring real artist-modeled indoor scenes with complete instance-level meshes and annotated videos.</li><li>The method integrates with MiniMax-H3 and Wan2.1-I2V-14B models to achieve high consistency on PROWBench.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
-            <div class="band-score">8.45</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.13082" target="_blank" rel="noopener">OpticsLab LLM Agent Benchmark</a></h3>
+            <div class="band-score">8.22</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.17172" target="_blank" rel="noopener">Code Representation for Agents and Multimodal Models</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 366d old</span>
+                <span class="old"> &middot; 730d old</span>
             </p>
             <div class="story-body">
-                <p>OpticsLab is a new interactive benchmark simulating tabletop optics with six classes of real-world imperfections, revealing that even top language models pass only about half of the physical tasks.</p>
+                <p>Developments in code representation include PyRUA-Coder 1.0 utilizing Residual Contextual Reasoning for robot-use agents and Qwen-SVG using pure code as a shared format to unify text, image, video, and audio generation.</p>
                 
-                <ul><li>OpticsLab simulates geometric routing, wave propagation, light-matter interaction, and detection through a four-layer forward-physics engine.</li><li>The benchmark injects six real-world imperfections including fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and optical damage.</li><li>Claude Opus-5.5 passes roughly half of the tasks under strict calibration and scores zero when assembling complex setups from scratch.</li></ul>
+                <ul><li>PyRUA-Coder 1.0 uses Residual Contextual Reasoning (RCR), which pairs executable code with line-level semantic annotations instead of standalone text reasoning.</li><li>The 27B model runs at roughly 1 second per inference turn and consumes 18 to 45 times fewer tokens than equivalent reasoning agents.</li><li>Trained exclusively in simulation via Residual Context Distillation and reinforcement learning, the model achieves a 57.1 percent success rate on RoboTwin 2.0.</li></ul>
                 
             </div>
         </article>
@@ -447,21 +447,21 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">8.38</span>
+            <span class="tail-rank">7.67</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.15097" target="_blank" rel="noopener">Tencent WeMM-Embedding-Omni Release</a>
-                <p>Tencent released WeMM-Embedding-Omni, a family of universal omnimodal embedding models ranging from 0.9B to 35B parameters that map text, images, visual documents, audio, and video into a shared vector space.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.17246" target="_blank" rel="noopener">Mapping Latent Knowledge in Foundation Models</a>
+                <p>A new survey categorizes how large foundation models store internal knowledge that they do not express reliably.</p>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">8.3</span>
+            <span class="tail-rank">7.67</span>
             <span class="tail-title">
-                <a class="title-link" href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/" target="_blank" rel="noopener">Cloudflare Scales Git Repositories</a>
-                <p>Cloudflare scaled its Artifacts product to 40 million Git repositories in 90 days by backing each repository with a Durable Object.</p>
+                <a class="title-link" href="https://arxiv.org/abs/2612.15668" target="_blank" rel="noopener">Quantum Mechanics and Physics Research</a>
+                <p>Recent quantum physics studies explore quantum scars existing without periodic orbits, speed limits for coherent quantum learning governed by loss action, and programmable non-Hermitian relaxation in unitary circuits.</p>
             </span>
-            <span class="tail-src">Cloudflare Blog</span>
+            <span class="tail-src">arXiv quant-ph</span>
         </div>
         
     </section>
@@ -476,15 +476,15 @@
         <div class="tail-row">
             <span class="tail-rank">7.67</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.11844" target="_blank" rel="noopener">Coding2Anything Review of Coding Agent Systems</a>
+                <a class="title-link" href="https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/" target="_blank" rel="noopener">AI Labs Hiring Staff Engineers for Coding RLHF</a>
             </span>
-            <span class="tail-src">Hugging Face Papers</span>
+            <span class="tail-src">Pragmatic Engineer</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">7.37</span>
+            <span class="tail-rank">6.67</span>
             <span class="tail-title">
-                <a class="title-link" href="https://blog.cloudflare.com/introducing-cloud-workload-security/" target="_blank" rel="noopener">Cloudflare Cloud Workload Security Launch</a>
+                <a class="title-link" href="https://blog.cloudflare.com/pq-your-domain/" target="_blank" rel="noopener">Cloudflare Post-Quantum Cryptography Migration</a>
             </span>
             <span class="tail-src">Cloudflare Blog</span>
         </div>
@@ -500,14 +500,14 @@
     <footer class="colophon">
         <span>
             
-            14 feeds polled &middot; 11 answered &middot; 
-            9 analysed &middot; 
+            14 feeds polled &middot; 12 answered &middot; 
+            10 analysed &middot; 
             
             7 on this page &middot; below signal 5 dropped
-            <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
+            <br>No answer: Import AI, Quantum Zeitgeist.
             
         </span>
-        <span>Built 2026-12-10</span>
+        <span>Built 2026-12-11</span>
     </footer>
 
 </div>
