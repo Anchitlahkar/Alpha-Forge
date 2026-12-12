@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-11</title>
+    <title>Alpha Forge &mdash; 2026-12-12</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,8 +354,8 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-11</b><br>
-            5 of 7 cleared
+            <b>2026-12-12</b><br>
+            3 of 3 cleared
         </div>
     </header>
 
@@ -365,43 +365,43 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>3D Coding Foundations and Surveys</h2>
-            <div class="score">8.38<small>Ranked</small></div>
+            <h2>Netflix Model Serving Evolution</h2>
+            <div class="score">7.52<small>Ranked</small></div>
         </div>
 
         <div class="lead-rule"></div>
 
         <p class="credit">
-            AI Research
-             &middot; Hugging Face Papers
+            Software Engineering
+             &middot; Netflix Tech Blog
              &middot; 11 Dec
-            <span class="old"> &middot; 365 days old</span>
-             &middot; signal 8.0/10
+            
+             &middot; signal 7.0/10
         </p>
 
-        <p class="deck">A comprehensive survey compiles 500 methods and 71 benchmarks for 3D coding, which replaces static meshes with executable code for editing and simulation.</p>
+        <p class="deck">Netflix transitioned its model serving architecture from in-process Java JNI calls to a dedicated remote inference service using Triton and standard protocols to support classical machine learning, deep learning, and large language models at 1 million requests per second.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Meshes and neural radiance fields fail during editing or simulation because they lack explicit program structure. Representing spatial geometry as executable code enables deterministic verification and reliable manipulation by language agents.</p>
+            <p>Decoupling inference from application runtimes allows you to scale compute hardware independently and integrate large language models without rewriting core service logic. Without this separation, resource contention between business threads and native ML runtimes limits throughput.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>The survey organizes 500 plus works across eight executable ecosystems, ranging from parametric CAD to shaders and animation scripts.</li><li>Only 1 out of 71 audited benchmarks tests counterfactual edits on newly inferred code.</li><li>Multi-turn generation trajectories outperform single-turn outputs by 11.75 points.</li><li>Frontier multimodal large language models recover only 7.7 percent of physical parameters from video within a 20 percent tolerance.</li></ul>
+            <ul><li>Early model serving executed inference inside the JVM via JNI, which created memory management issues and thread contention.</li><li>The Model Scoring Service moved inference to remote gRPC containers, separating GPU-heavy workloads from CPU-bound application servers.</li><li>A unified control plane now coordinates the deployment of both model workflows and inference clusters together.</li><li>The platform handles 1 million requests per second across hundreds of model versions.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Clone the repository at github.com/Halley-Lab/Awesome-3D-Coding.</li><li>Read the arXiv paper 2612.17181.</li></ul>
+            <ul><li>Clone the Triton Inference Server repository at https://github.com/triton-inference-server/server to examine its architecture.</li><li>Read the Open Inference Protocol specification to understand standard tensor transport formats.</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2612.17181" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -410,31 +410,31 @@
     <section class="band">
         
         <article class="band-item">
-            <div class="band-score">8.22</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.14777" target="_blank" rel="noopener">Object Anchor Generative Video Rendering</a></h3>
+            <div class="band-score">7.45</div>
+            <h3><a class="title-link" href="https://blog.cloudflare.com/open-sourcing-infire/" target="_blank" rel="noopener">Open-sourcing Infire</a></h3>
             <p class="credit">
-                AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 730d old</span>
+                Software Engineering &middot; Cloudflare Blog
+                
             </p>
             <div class="story-body">
-                <p>Object Anchor introduces InstRoPE to track instance identity and camera transforms for consistent generative video rendering.</p>
+                <p>Cloudflare open-sourced Infire, a Rust inference engine that achieves up to 44% faster prefill than SGLang on the Kimi K2.7 Code model by using disaggregated prefill over RDMA.</p>
                 
-                <ul><li>Object Anchor uses InstRoPE to extend rotary position embeddings with instance identity and 6-DoF camera-to-anchor transforms.</li><li>HyperScene is a newly constructed dataset featuring real artist-modeled indoor scenes with complete instance-level meshes and annotated videos.</li><li>The method integrates with MiniMax-H3 and Wan2.1-I2V-14B models to achieve high consistency on PROWBench.</li></ul>
+                <ul><li>Infire is written in Rust.</li><li>It uses disaggregated prefill over RDMA to push GPU efficiency.</li><li>It achieves up to 44% faster prefill than SGLang on Kimi K2.7 Code.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
-            <div class="band-score">8.22</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.17172" target="_blank" rel="noopener">Code Representation for Agents and Multimodal Models</a></h3>
+            <div class="band-score">6.97</div>
+            <h3><a class="title-link" href="https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on" target="_blank" rel="noopener">Cross-Border Architectural Contributions in Open-Weight LLMs</a></h3>
             <p class="credit">
-                AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 730d old</span>
+                AI Research &middot; Ahead of AI
+                
             </p>
             <div class="story-body">
-                <p>Developments in code representation include PyRUA-Coder 1.0 utilizing Residual Contextual Reasoning for robot-use agents and Qwen-SVG using pure code as a shared format to unify text, image, video, and audio generation.</p>
+                <p>Modern open-weight large language models combine architectural components developed by both US and Chinese labs, such as Rotary Position Embeddings originating from Zhuiyi Technology.</p>
                 
-                <ul><li>PyRUA-Coder 1.0 uses Residual Contextual Reasoning (RCR), which pairs executable code with line-level semantic annotations instead of standalone text reasoning.</li><li>The 27B model runs at roughly 1 second per inference turn and consumes 18 to 45 times fewer tokens than equivalent reasoning agents.</li><li>Trained exclusively in simulation via Residual Context Distillation and reinforcement learning, the model achieves a 57.1 percent success rate on RoboTwin 2.0.</li></ul>
+                <ul><li>US and Chinese open-weight models mutually build upon each other's architectural components and design choices.</li><li>Jianlin Su and colleagues at Zhuiyi Technology proposed Rotary Position Embeddings, known as RoPE, in the 2021 RoFormer paper.</li><li>The original LLaMA paper explicitly credits RoFormer for introducing Rotary Position Embeddings.</li></ul>
                 
             </div>
         </article>
@@ -444,52 +444,9 @@
 
     
     
-    <section class="tail">
-        
-        <div class="tail-row">
-            <span class="tail-rank">7.67</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.17246" target="_blank" rel="noopener">Mapping Latent Knowledge in Foundation Models</a>
-                <p>A new survey categorizes how large foundation models store internal knowledge that they do not express reliably.</p>
-            </span>
-            <span class="tail-src">Hugging Face Papers</span>
-        </div>
-        
-        <div class="tail-row">
-            <span class="tail-rank">7.67</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://arxiv.org/abs/2612.15668" target="_blank" rel="noopener">Quantum Mechanics and Physics Research</a>
-                <p>Recent quantum physics studies explore quantum scars existing without periodic orbits, speed limits for coherent quantum learning governed by loss action, and programmable non-Hermitian relaxation in unitary circuits.</p>
-            </span>
-            <span class="tail-src">arXiv quant-ph</span>
-        </div>
-        
-    </section>
-    
 
     
 
-    
-    <h2 class="rubric">Also cleared <span class="n">2</span></h2>
-    <section class="tail">
-        
-        <div class="tail-row">
-            <span class="tail-rank">7.67</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/" target="_blank" rel="noopener">AI Labs Hiring Staff Engineers for Coding RLHF</a>
-            </span>
-            <span class="tail-src">Pragmatic Engineer</span>
-        </div>
-        
-        <div class="tail-row">
-            <span class="tail-rank">6.67</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://blog.cloudflare.com/pq-your-domain/" target="_blank" rel="noopener">Cloudflare Post-Quantum Cryptography Migration</a>
-            </span>
-            <span class="tail-src">Cloudflare Blog</span>
-        </div>
-        
-    </section>
     
 
     <h2 class="rubric">This week, joined up</h2>
@@ -500,14 +457,14 @@
     <footer class="colophon">
         <span>
             
-            14 feeds polled &middot; 12 answered &middot; 
-            10 analysed &middot; 
+            14 feeds polled &middot; 11 answered &middot; 
+            5 analysed &middot; 
             
-            7 on this page &middot; below signal 5 dropped
-            <br>No answer: Import AI, Quantum Zeitgeist.
+            3 on this page &middot; below signal 5 dropped
+            <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-11</span>
+        <span>Built 2026-12-12</span>
     </footer>
 
 </div>
