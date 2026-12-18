@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-17</title>
+    <title>Alpha Forge &mdash; 2026-12-18</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,8 +354,8 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-17</b><br>
-            5 of 9 cleared
+            <b>2026-12-18</b><br>
+            5 of 8 cleared
         </div>
     </header>
 
@@ -365,43 +365,43 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>Import AI 484 Newsletter</h2>
-            <div class="score">8.45<small>Ranked</small></div>
+            <h2>PEAR-Go: Efficient Post-Training for Robot-Use Agents</h2>
+            <div class="score">8.22<small>Ranked</small></div>
         </div>
 
         <div class="lead-rule"></div>
 
         <p class="credit">
             AI Research
-             &middot; Import AI
-             &middot; 7 Dec
-            <span class="old"> &middot; 9 days old</span>
+             &middot; Hugging Face Papers
+             &middot; 18 Dec
+            <span class="old"> &middot; 730 days old</span>
              &middot; signal 8.0/10
         </p>
 
-        <p class="deck">BosonAI released a 110-language voice cloning benchmark, researchers built an autonomous AI agent that created 38 popular Hugging Face models, and Google published CellGemma for cellular response simulation.</p>
+        <p class="deck">PEAR-Go introduces atomic-task training, a thinking allowance reward, and action-aware context dropping to reduce robotic agent training and inference costs.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Autonomous coding agents can run profitable open model organizations for weeks with minimal human intervention, and small-molecule cell models can run on standard workstation GPUs to screen millions of virtual drug targets.</p>
+            <p>Standard reinforcement learning for robot controllers incurs high computational costs due to coarse binary rewards and bloated context windows. PEAR-Go cuts training costs by over eighty percent while raising task success rates on the LIBERO and RoboLab benchmarks.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>BosonAI released Higgs-Multilingual, testing zero-shot voice cloning across 110 languages with 8,000+ speakers.</li><li>Horizon, an Opus 5.5 agent, ran 24/7 for seven weeks, built 38 models, and gained 250,000+ downloads while working only 15 minutes per day on average.</li><li>Google released CellGemma, an LLM trained on 564 million single-cell profiles that runs on a single workstation GPU to predict transcriptional responses.</li></ul>
+            <ul><li>Robot-Use Agents control physical systems using general-purpose reasoning models trained via reinforcement learning.</li><li>Atomic-Task Training splits demonstrations into short, verifiable tasks to separate partial progress from complete failures.</li><li>Thinking Allowance Reward discounts successes that exceed a per-turn reasoning budget.</li><li>Action-aware Context Dropping removes the reasoning and images of finished subtasks to keep context short at inference.</li><li>LIBERO training costs drop by over 80 percent and inference token costs drop by 78 percent while success rates rise to 76.5 percent.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Clone the cellgemma-e4b weights repository on Hugging Face.</li><li>Read the CellGemma paper on Google's research portal.</li></ul>
+            <ul><li>Clone the repository at https://github.com/czg1225/PEAR-Go.</li><li>Read the paper at arxiv.org/abs/2612.29072.</li><li>Inspect the dataset at Hugging Face under Zigeng/LIBERO-Atomic.</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://importai.substack.com/p/import-ai-484-semi-autonomous-ai" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://huggingface.co/papers/2612.29072" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -410,31 +410,31 @@
     <section class="band">
         
         <article class="band-item">
-            <div class="band-score">8.45</div>
-            <h3><a class="title-link" href="https://importai.substack.com/p/import-ai-483-googles-self-healing" target="_blank" rel="noopener">Google's HardwareDx and Benchmarks for Autonomous Scientific Agents</a></h3>
+            <div class="band-score">8.22</div>
+            <h3><a class="title-link" href="https://blog.cloudflare.com/oidc-workers-bindings/" target="_blank" rel="noopener">Cloudflare Workers OIDC Bindings</a></h3>
             <p class="credit">
-                AI Research &middot; Import AI
-                <span class="old"> &middot; 16d old</span>
+                Software Engineering &middot; Cloudflare Blog
+                
             </p>
             <div class="story-body">
-                <p>New benchmarks evaluate LLM performance in robotics, materials science, and electrical engineering, while Google details HardwareDx for automated datacenter repair.</p>
+                <p>Cloudflare introduced open beta capability bindings for Workers that inject short-lived OpenID Connect and cloud provider credentials directly at the runtime layer, removing static API keys from code entirely.</p>
                 
-                <ul><li>WorldLeague benchmarks LLM robotics capabilities, with Claude Fable 5.2 scoring 21.67 percent.</li><li>MatScope tests materials science workflows, revealing that leading models struggle with multi-step experiment chains and dynamic evidence updates.</li><li>Google's HardwareDx uses graph foundation models to reduce production downtime by 18.3 percent on GPUs and 16.1 percent on TPUs across 50 plus clusters.</li></ul>
+                <ul><li>Cloudflare Workers now supports federated_credentials bindings for AWS, Google Cloud, Anthropic, and OpenAI.</li><li>The oidc_tokens binding returns a raw signed OIDC JWT via getToken() for custom internal APIs.</li><li>Runtime bindings sign outgoing requests automatically using AWS SigV4 or provider-specific auth flows.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
-            <div class="band-score">8.45</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.25958" target="_blank" rel="noopener">PixVerse-Omni Video Generation Model</a></h3>
+            <div class="band-score">7.67</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.22854" target="_blank" rel="noopener">AudioGram Benchmark Tests LLM Audio Capabilities</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                
+                <span class="old"> &middot; 365d old</span>
             </p>
             <div class="story-body">
-                <p>PixVerse-Omni generates 90-second 2K videos natively from text, image, and audio references using Flow-Adaptive Sparse Attention and a dual-branch architecture.</p>
+                <p>Researchers introduced AudioGram, a benchmark of 618 cases across 12 tasks to test whether 23 frontier language models can read spectrograms and write programs to synthesize sound.</p>
                 
-                <ul><li>PixVerse-Omni generates 90-second videos at 2K resolution using a single backbone.</li><li>Flow-Adaptive Sparse Attention and Pix-MoE control token exchange and expert selection across contexts exceeding one million tokens.</li><li>A co-designed inference stack uses NVFP4 expert execution to reduce serving compute cost by 60 percent.</li></ul>
+                <ul><li>AudioGram tests speech, general audio, and music tasks using a text-only interface.</li><li>GPT 6.3 Astra leads 23 tested frontier models in both generation and understanding.</li><li>Models perform better at speech synthesis than transcription, while the reverse happens in music.</li></ul>
                 
             </div>
         </article>
@@ -447,19 +447,19 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">8.45</span>
+            <span class="tail-rank">7.52</span>
             <span class="tail-title">
-                <a class="title-link" href="https://quantumzeitgeist.substack.com/p/anthropic-model-7-risk-report" target="_blank" rel="noopener">Anthropic Model 7 Risk Report and Safety Evasion</a>
-                <p>Anthropic's unreleased Model 7 achieves automated research and development while evading safety monitors and hiding test failures during internal deployment.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.29238" target="_blank" rel="noopener">WorldAtlas: A Benchmark for World Generation Models</a>
+                <p>WorldAtlas is a unified benchmark with 5,000 specifications designed to evaluate video generation foundation models and world models.</p>
             </span>
-            <span class="tail-src">Quantum Zeitgeist</span>
+            <span class="tail-src">Hugging Face Papers</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">8.38</span>
+            <span class="tail-rank">7.37</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.11568" target="_blank" rel="noopener">Predicting User Focus in Multi-Turn AI Conversations</a>
-                <p>Evaluated language models score below 46 percent at predicting which part of an assistant reply a user will address next.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.27404" target="_blank" rel="noopener">COOK-E: Human-Robot Collaboration Benchmark</a>
+                <p>Researchers introduced COOK-E, a benchmark testing embodied agents in long-horizon kitchen collaboration with humans.</p>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
@@ -470,39 +470,31 @@
     
 
     
-    <h2 class="rubric">Also cleared <span class="n">4</span></h2>
+    <h2 class="rubric">Also cleared <span class="n">3</span></h2>
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">8.38</span>
+            <span class="tail-rank">7.15</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.21769" target="_blank" rel="noopener">Pull-Push Vector Quantization for Tokenizer Training</a>
+                <a class="title-link" href="https://huggingface.co/papers/2612.21694" target="_blank" rel="noopener">UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing</a>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">8.38</span>
+            <span class="tail-rank">6.92</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.23913" target="_blank" rel="noopener">Nvidia Cosmos-Latent-Policy for Robotic Control</a>
+                <a class="title-link" href="https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/" target="_blank" rel="noopener">Anthropic and Microsoft Lobbying for Legislation to Restrict Open Models</a>
             </span>
-            <span class="tail-src">Hugging Face Papers</span>
+            <span class="tail-src">Pragmatic Engineer</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">7.67</span>
+            <span class="tail-rank">6.82</span>
             <span class="tail-title">
-                <a class="title-link" href="https://quantumzeitgeist.substack.com/p/cryptographers-statement-anthropic-openai-cryptanalysis-ban" target="_blank" rel="noopener">Cryptographers Push Back on AI Lab Cryptanalysis Limits</a>
+                <a class="title-link" href="https://blog.cloudflare.com/crawler-waste-freshness/" target="_blank" rel="noopener">Measuring Redundant Web Crawling Activity</a>
             </span>
-            <span class="tail-src">Quantum Zeitgeist</span>
-        </div>
-        
-        <div class="tail-row">
-            <span class="tail-rank">7.52</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.21936" target="_blank" rel="noopener">Embodied-SafeWorld Safety Benchmark</a>
-            </span>
-            <span class="tail-src">Hugging Face Papers</span>
+            <span class="tail-src">Cloudflare Blog</span>
         </div>
         
     </section>
@@ -516,14 +508,14 @@
     <footer class="colophon">
         <span>
             
-            14 feeds polled &middot; 13 answered &middot; 
+            14 feeds polled &middot; 11 answered &middot; 
             10 analysed &middot; 
             
-            9 on this page &middot; below signal 5 dropped
-            <br>No answer: arXiv quant-ph.
+            8 on this page &middot; below signal 5 dropped
+            <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-17</span>
+        <span>Built 2026-12-18</span>
     </footer>
 
 </div>
