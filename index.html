@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-19</title>
+    <title>Alpha Forge &mdash; 2026-12-20</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,8 +354,8 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-19</b><br>
-            4 of 4 cleared
+            <b>2026-12-20</b><br>
+            3 of 3 cleared
         </div>
     </header>
 
@@ -365,7 +365,7 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>ARC-AGI-3D Spatial AI Benchmark Release</h2>
+            <h2>LLM Architecture Trends and Qwen4 Benchmarks</h2>
             <div class="score">8.45<small>Ranked</small></div>
         </div>
 
@@ -373,35 +373,35 @@
 
         <p class="credit">
             AI Research
-             &middot; Hugging Face Papers
-             &middot; 18 Dec
-            <span class="old"> &middot; 731 days old</span>
+             &middot; Ahead of AI
+             &middot; 19 Dec
+            
              &middot; signal 8.0/10
         </p>
 
-        <p class="deck">Researchers released ARC-AGI-3D, a physics-based benchmark featuring 12 simulated environments, 48 tasks, and 96 instruction variants to evaluate agentic reasoning and motor control in spatial AI.</p>
+        <p class="deck">Sebastian Raschka's December 2026 LLM research roundup covers open-weight releases, the 50/50 split between hybrid and full attention models, open-weight performance lags, and local benchmarks of Qwen4 on a DGX Spark.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Current vision models struggle with spatial reasoning and unexpected physical emergencies, succeeding in only four out of 240 emergency trials. Bridging this gap requires fundamentally new architectures that combine visual exploration with contact-rich physics simulation.</p>
+            <p>Hybrid attention architectures and n-gram table offloading allow models like Qwen4 to run 4.8x faster while cutting memory overhead by 12 GiB on local hardware.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>ARC-AGI-3D evaluates agents across 12 simulated 3D environments, 5 domains, and 48 tasks.</li><li>Top agents solve 45.8 percent of independent variants compared to 88.1 percent for humans.</li><li>Agents succeed in just 4 out of 240 emergency trials, exposing a severe limitation in handling unexpected events.</li><li>The benchmark splits into a High-Level track for cognitive decision-making and a Native track for open-interface motor control.</li></ul>
+            <ul><li>Hybrid attention models now make up 50 percent of recent architectures, entirely replacing pure full attention models in current releases.</li><li>Amazon Ergo 1.1T launched with a sliding-window and grouped-query attention hybrid design, taking the lead among US open-weight models on the Artificial Analysis Intelligence Index.</li><li>Open-weight models lag behind proprietary frontier models by roughly 2 to 6 months based on historical release dates.</li><li>Qwen4-35B-A3B uses Gated DeltaNet in 30 layers and Qwen Sparse Attention in the remaining 10 layers.</li><li>Enabling lazy mode in llama.cpp for Qwen4's 20B parameter n-gram table recovers 10.9 GiB of RAM with only a 3.5 percent drop in generation speed on a 4,096-token prompt.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Clone the repository at github.com/arcevaluation/arc-agi-3d to inspect the environment setup.</li><li>Read paper 2612.28817 on Hugging Face to review the task taxonomy.</li></ul>
+            <ul><li>Clone llama.cpp and test Qwen4-35B-A3B with the `--lazy-mode on` flag to verify memory recovery on your hardware.</li><li>Read Sebastian Raschka's book Build a Reasoning Model (From Scratch) to study cross-entropy loss calculations in PyTorch.</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2612.28817" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -410,31 +410,31 @@
     <section class="band">
         
         <article class="band-item">
-            <div class="band-score">8.45</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.29160" target="_blank" rel="noopener">ESPA Trillion-Parameter Local Model Execution</a></h3>
+            <div class="band-score">8.38</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.25628" target="_blank" rel="noopener">FEAL AI Agent Scientific Laboratory Benchmark</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 731d old</span>
+                <span class="old"> &middot; 367d old</span>
             </p>
             <div class="story-body">
-                <p>Researchers developed ESPA, a system enabling massive models—such as a 1.6-trillion-parameter model on a 24 GB GPU laptop and a 748-billion-parameter model on a 12 GB phone—to run locally using hierarchical expert caching and incremental cache reuse.</p>
+                <p>Researchers introduced FEAL, a benchmark testing 12 AI models across 90 virtual laboratory experiments to evaluate scientific reasoning and safety protocols.</p>
                 
-                <ul><li>ESPA runs a 1.6T parameter model on a laptop with a 24 GB GPU and a 748B parameter model on a phone with 12 GB of memory.</li><li>LUMI is a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity.</li><li>Log-Structured Context eliminates redundant context processing through incremental cache reuse.</li></ul>
+                <ul><li>FEAL tests general scientific competence across 90 experiment families and 9 fields using recorded measurements from real laboratories.</li><li>GPT-6 Astra achieved the highest pass rate, successfully completing every instance in only 15 out of 90 tasks.</li><li>50.1% of classified model failures stem from misreading measurements, mistaking artifacts for signals, or acting on insufficient evidence.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
-            <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.23279" target="_blank" rel="noopener">AASIST4 Speech Deepfake Detection Release</a></h3>
+            <div class="band-score">8.22</div>
+            <h3><a class="title-link" href="https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4" target="_blank" rel="noopener">Generative Recommendation at Netflix</a></h3>
             <p class="credit">
-                AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 731d old</span>
+                AI Research &middot; Netflix Tech Blog
+                
             </p>
             <div class="story-body">
-                <p>Researchers have released AASIST4, a speech deepfake detector that combines a W2V-BERT 2.0 front-end with a scaled AASIST graph back-end, trained on 26,000 hours of audio across 40 languages.</p>
+                <p>Netflix evaluated an eight billion parameter language model with four-token semantic IDs for recommendations, determining that autoregressive generation outperforms parallel multi-token prediction on ranking quality and training cost.</p>
                 
-                <ul><li>AASIST4 achieves a pooled equal error rate of 4.05% across 15 public benchmarks, outperforming prior released detectors.</li><li>The model stays below 1% error on ten benchmarks and outperforms other systems on clean audio even under noise and time stretching.</li><li>Training data and front-end representation drive generalization, while augmentation prevents the pooled equal error rate from rising by 59%.</li></ul>
+                <ul><li>Semantic IDs represent catalog items as a four-token sequence derived from content embeddings rather than arbitrary lookup numbers.</li><li>Autoregressive generation improved overall ranking by 2.0% and discovery ranking by 7.3% compared to multi-token prediction.</li><li>The full semantic ID system boosted new title recommendation accuracy by 77.3% relative to a non-SID baseline.</li></ul>
                 
             </div>
         </article>
@@ -443,19 +443,6 @@
     
 
     
-    
-    <section class="tail">
-        
-        <div class="tail-row">
-            <span class="tail-rank">8.38</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.29132" target="_blank" rel="noopener">Recurva Recursive Self-Improvement Protocol</a>
-                <p>Recurva has introduced an algorithm-independent nested-loop protocol designed to audit and execute recursive self-improvement algorithms.</p>
-            </span>
-            <span class="tail-src">Hugging Face Papers</span>
-        </div>
-        
-    </section>
     
 
     
@@ -471,13 +458,13 @@
         <span>
             
             14 feeds polled &middot; 11 answered &middot; 
-            6 analysed &middot; 
+            4 analysed &middot; 
             
-            4 on this page &middot; below signal 5 dropped
+            3 on this page &middot; below signal 5 dropped
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-19</span>
+        <span>Built 2026-12-20</span>
     </footer>
 
 </div>
