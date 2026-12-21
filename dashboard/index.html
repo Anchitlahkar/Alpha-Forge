@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-20</title>
+    <title>Alpha Forge &mdash; 2026-12-21</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,15 +354,119 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-20</b><br>
-            0 of 0 cleared
+            <b>2026-12-21</b><br>
+            5 of 5 cleared
         </div>
     </header>
 
     
 
     
-    <p class="empty">Nothing cleared the signal filter, and there is no earlier brief on file to fall back to.</p>
+    
+    <article class="lead">
+        <div class="lead-head">
+            <h2>Recursive Task Evolution for Terminal Agents</h2>
+            <div class="score">8.45<small>Ranked</small></div>
+        </div>
+
+        <div class="lead-rule"></div>
+
+        <p class="credit">
+            AI Research
+             &middot; Hugging Face Papers
+            
+            
+             &middot; signal 8.0/10
+        </p>
+
+        <p class="deck">Researchers introduce Recursive Task Evolution, which uses a model's failed attempts to construct new training tasks and raises Qwen3.5-27B pass rates on Terminal-Bench 2.1.</p>
+
+        <div class="story-body">
+            
+            <h4>So what</h4>
+            <p>Using an agent's own failures to generate new training tasks boosts terminal benchmark performance without manual data collection. This method scales reinforcement loops using only 5.8k reviewed trajectories.</p>
+            
+
+            
+            <h4>Key points</h4>
+            <ul><li>Recursive Task Evolution uses failed attempts and intermediate states to build new training tasks.</li><li>Skill grafting adapts existing tasks to require skills the model struggles to apply.</li><li>State grafting builds new tasks from intermediate states the model reached.</li><li>Training on 5.8k reviewed trajectories raised Qwen3.5-27B pass@1 from 42.70% to 62.64% on Terminal-Bench 2.1.</li></ul>
+            
+
+            
+            <h4>Worth doing</h4>
+            <ul><li>Read paper 2612.10994 on Hugging Face.</li></ul>
+            
+
+            
+        </div>
+
+        
+        <a class="read" href="https://huggingface.co/papers/2612.10994" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        
+    </article>
+
+    
+    
+    <section class="band">
+        
+        <article class="band-item">
+            <div class="band-score">8.45</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.28863" target="_blank" rel="noopener">TwinEnv-Bench: Evaluating Software Agents on Real Linux Host Shifts</a></h3>
+            <p class="credit">
+                AI Research &middot; Hugging Face Papers
+                
+            </p>
+            <div class="story-body">
+                <p>TwinEnv-Bench evaluates 9 frontier models across 93 tasks with single-variable Linux OS shifts, showing that baseline agent competence collapses from 99.0% to 48.3% when environments change.</p>
+                
+                <ul><li>Tested 9 frontier models across 5,022 paired trajectories on baseline and shifted Linux sandboxes.</li><li>End-to-End Target Pass@1 drops from 99.0% down to 48.3%, with strict three-run reliability falling to 33.6%.</li><li>Task-agnostic pre-flight prompts lift latent accuracy by up to 29.5 points but add 62% to 149% token overhead.</li></ul>
+                
+            </div>
+        </article>
+        
+        <article class="band-item">
+            <div class="band-score">8.45</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.29491" target="_blank" rel="noopener">Scaling Agent Trajectories from Web Corpora via Web2LongTraj</a></h3>
+            <p class="credit">
+                AI Research &middot; Hugging Face Papers
+                
+            </p>
+            <div class="story-body">
+                <p>Web2LongTraj mines 317 million web records into 1.15 million audited agent trajectories, expanding them via AnchorStretch and ArtifactStitch to train better language models.</p>
+                
+                <ul><li>Web2LongTraj processes natural web corpora to compile 1.15 million source-grounded agent trajectories from 317 million web records.</li><li>AnchorStretch inserts topically similar episodes between premises and dependent steps to extend within-task dependency distance.</li><li>ArtifactStitch connects trajectories through shared files to compose multi-task sessions.</li></ul>
+                
+            </div>
+        </article>
+        
+    </section>
+    
+
+    
+    
+    <section class="tail">
+        
+        <div class="tail-row">
+            <span class="tail-rank">8.38</span>
+            <span class="tail-title">
+                <a class="title-link" href="https://huggingface.co/papers/2612.28879" target="_blank" rel="noopener">Native-RUA: Vision-Language Models Writing Executable Python for Robots</a>
+                <p>Native-RUA is a 9 billion parameter vision-language model trained to output executable Python subgoals, coordinate 3D anchors from RGB views, and execute multi-turn robotic control.</p>
+            </span>
+            <span class="tail-src">Hugging Face Papers</span>
+        </div>
+        
+        <div class="tail-row">
+            <span class="tail-rank">7.6</span>
+            <span class="tail-title">
+                <a class="title-link" href="https://huggingface.co/papers/2612.31363" target="_blank" rel="noopener">Delta3R: Streaming 3D Reconstruction via Frame-wise Delta Attention</a>
+                <p>Delta3R uses frame-wise delta attention and a fixed-size recurrent state to perform streaming 3D reconstruction from video streams while reducing peak memory by 40%.</p>
+            </span>
+            <span class="tail-src">Hugging Face Papers</span>
+        </div>
+        
+    </section>
+    
+
     
 
     
@@ -375,11 +479,14 @@
     <footer class="colophon">
         <span>
             
-            0 on this page &middot; below signal 5 dropped
+            14 feeds polled &middot; 11 answered &middot; 
+            5 analysed &middot; 
             
+            5 on this page &middot; below signal 5 dropped
+            <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-20</span>
+        <span>Built 2026-12-21</span>
     </footer>
 
 </div>
