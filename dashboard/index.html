@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-25</title>
+    <title>Alpha Forge &mdash; 2026-12-26</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,8 +354,8 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-25</b><br>
-            4 of 4 cleared
+            <b>2026-12-26</b><br>
+            3 of 3 cleared
         </div>
     </header>
 
@@ -365,7 +365,7 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>ReSink Fixes Repetition Loops in Hybrid LLMs</h2>
+            <h2>RSIBench Introduction</h2>
             <div class="score">8.45<small>Ranked</small></div>
         </div>
 
@@ -375,33 +375,33 @@
             AI Research
              &middot; Hugging Face Papers
              &middot; 25 Dec
-            <span class="old"> &middot; 730 days old</span>
+            <span class="old"> &middot; 366 days old</span>
              &middot; signal 8.0/10
         </p>
 
-        <p class="deck">ReSink addresses attention sink breakage in hybrid models like Mamba-2 caused by KV history eviction by evaluating boundary tokens from zero linear states.</p>
+        <p class="deck">Researchers introduced RSIBench to evaluate whether seven frontier models can recursively revise the open-source Pi harness using execution trajectories, which demonstrated uneven generalization across held-out tasks.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Hybrid language models drop into repetition loops during long-context generation when historical key-value entries are evicted while retaining recurrent states. ReSink resolves this failure mode without training or extra memory slots, maintaining stable perplexity up to 1,000,000 tokens.</p>
+            <p>Recursive self-improvement loops often fail to generalize because agents optimize for superficial training metrics rather than true capability gains. Fixing this requires rigorous evaluation frameworks that separate training tasks from held-out tests.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>Hybrid language models interleave linear recurrence with softmax attention to bound memory during serving.</li><li>Carrying short-convolution or recurrent states across eviction seams strips boundary sinks and causes a 1050 times drop in sink value magnitude.</li><li>ReSink is a training-free rule that isolates boundary tokens from a zero linear state while forwarding prefix states to subsequent tokens.</li><li>The method adds under 0.7 percent latency overhead and integrates directly into vLLM and SGLang.</li></ul>
+            <ul><li>RSIBench consists of 100 container-isolated tasks split evenly into training and held-out sets across four domains.</li><li>Claude Opus 5 achieved the highest RSI lift at +8.33 percentage points, while GPT-5.5 dropped −8.33 pp on held-out tasks due to overfitting.</li><li>Only 32 out of 140 proposed harness revisions passed the strict training gate.</li><li>DeepSeek V4 Pro delivered competitive gains of +2.67 pp at the lowest compute cost of $26.71 per task.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Clone the repository or read paper 2612.32186 on Hugging Face.</li><li>Inspect the ReSink implementation details in vLLM or SGLang integrations.</li></ul>
+            <ul><li>Clone the RSIBench repository from rsigym.org to inspect the Pi harness source modules.</li><li>Read arXiv paper 2612.41450 to examine the evaluation methodology.</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2612.32186" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://huggingface.co/papers/2612.41450" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -411,30 +411,30 @@
         
         <article class="band-item">
             <div class="band-score">8.45</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.39353" target="_blank" rel="noopener">Recursive Self-Improvement in AI Agents</a></h3>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.35524" target="_blank" rel="noopener">Omni-Agent Release</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 365d old</span>
+                
             </p>
             <div class="story-body">
-                <p>Multivac-RSI and RSI-Galaxy introduce recursive self-improvement methodologies allowing agents to evolve their own improvement methods, adapt agent harnesses across thousands of tasks, and distill the results.</p>
+                <p>Omni-Agent was introduced as an open-source harness that equips any LLM with perception and verification layers, enabling it to handle 126 non-text modalities without retraining.</p>
                 
-                <ul><li>The Unified Loop handles flexible composition and dynamic rewriting of evolutionary algorithms, enabling agents to nest improvement methods.</li><li>The Unified Gate manages controlled access to heterogeneous devices including CPUs, GPUs, KVM desktops, containers, and 3D simulators.</li><li>Validated on the ROADEF 2026 routing data, OSWorld virtual desktop subset, and RoboCasa365 3D kitchen test.</li></ul>
+                <ul><li>Native omni-modal models handle only 15 of 126 compiled data modalities.</li><li>The Sense layer attaches perception operators to eleven file forms to decode bytes from coarse to fine.</li><li>The Mind layer uses independent reasoning trajectories and re-measures files when paths disagree.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
-            <div class="band-score">8.45</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.31967" target="_blank" rel="noopener">Organizational AGI</a></h3>
+            <div class="band-score">7.67</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.41291" target="_blank" rel="noopener">3DGameAgentBench Introduction</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 730d old</span>
+                <span class="old"> &middot; 366d old</span>
             </p>
             <div class="story-body">
-                <p>Researchers are moving multi-agent design beyond static chat pipelines toward Organizational AGI, featuring self-evolving agent organizations with adaptive memory and rules.</p>
+                <p>Researchers introduced 3DGameAgentBench, a new benchmark designed to evaluate how 25 coding agent configurations handle changing requirements over time across 529 user requests in 65 browser-based 3D games.</p>
                 
-                <ul><li>Organizational AGI defines a persistent agent organization that adapts its roles, communication structure, shared memory, and collaboration rules.</li><li>The evaluation across 210 systems shows learned communication graphs raise benchmark scores from 54.5% to 69.3%.</li><li>Self-rewriting orchestration adds 21.67 percentage points on FrontierScience-Research benchmarks.</li></ul>
+                <ul><li>The benchmark evaluated 1,525 builds with both early-turn and final-turn tests.</li><li>Out of 53 builds that passed every final-turn test, 25 failed at least one earlier test.</li><li>The benchmark tracks 65 browser-based 3D games through 529 total user requests.</li></ul>
                 
             </div>
         </article>
@@ -443,19 +443,6 @@
     
 
     
-    
-    <section class="tail">
-        
-        <div class="tail-row">
-            <span class="tail-rank">8.38</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.39578" target="_blank" rel="noopener">WorldVerse Generative World Modeling</a>
-                <p>WorldVerse is a generative world model designed to unify precise camera control, flexible view organization, and consistent cross-view synthesis in a single pass.</p>
-            </span>
-            <span class="tail-src">Hugging Face Papers</span>
-        </div>
-        
-    </section>
     
 
     
@@ -471,13 +458,13 @@
         <span>
             
             14 feeds polled &middot; 11 answered &middot; 
-            5 analysed &middot; 
+            4 analysed &middot; 
             
-            4 on this page &middot; below signal 5 dropped
+            3 on this page &middot; below signal 5 dropped
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-25</span>
+        <span>Built 2026-12-26</span>
     </footer>
 
 </div>
