@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-27</title>
+    <title>Alpha Forge &mdash; 2026-12-28</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,15 +354,119 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-27</b><br>
-            0 of 0 cleared
+            <b>2026-12-28</b><br>
+            5 of 5 cleared
         </div>
     </header>
 
     
 
     
-    <p class="empty">Nothing cleared the signal filter, and there is no earlier brief on file to fall back to.</p>
+    
+    <article class="lead">
+        <div class="lead-head">
+            <h2>Uspace MLLM for Spatial Reasoning and 3D Reconstruction</h2>
+            <div class="score">8.38<small>Ranked</small></div>
+        </div>
+
+        <div class="lead-rule"></div>
+
+        <p class="credit">
+            AI Research
+             &middot; Hugging Face Papers
+             &middot; 24 Dec
+            <span class="old"> &middot; 734 days old</span>
+             &middot; signal 8.0/10
+        </p>
+
+        <p class="deck">Researchers introduced Uspace, a multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding depth and camera pose directly from hidden states.</p>
+
+        <div class="story-body">
+            
+            <h4>So what</h4>
+            <p>A single causal model can decode dense depth and camera pose directly from hidden states while answering spatial questions on a video stream. This eliminates the need for external 3D geometry modules.</p>
+            
+
+            
+            <h4>Key points</h4>
+            <ul><li>Uspace uses prediction heads to decode per-frame dense depth and camera pose directly from hidden states during a single causal pass.</li><li>The model includes StreamLink, a temporal vision encoder that adds early temporal modeling and links each frame to past frames before tokens enter the language model.</li><li>Uspace-4B achieves 74.2 on VSI-Bench, scores 96.1% answer-timing accuracy on Stream3D-Bench, and processes each streamed frame in 33 ms on a single GPU.</li></ul>
+            
+
+            
+            <h4>Worth doing</h4>
+            <ul><li>Read paper 2612.41456 on arXiv.</li><li>Check out the Catalan258/Uspace-4B model on Hugging Face.</li></ul>
+            
+
+            
+        </div>
+
+        
+        <a class="read" href="https://huggingface.co/papers/2612.41456" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        
+    </article>
+
+    
+    
+    <section class="band">
+        
+        <article class="band-item">
+            <div class="band-score">8.38</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.41334" target="_blank" rel="noopener">NumericBridge for GPU and NPU Numerical Discrepancies</a></h3>
+            <p class="credit">
+                AI Research &middot; Hugging Face Papers
+                <span class="old"> &middot; 730d old</span>
+            </p>
+            <div class="story-body">
+                <p>NumericBridge is an open-source agentic framework designed to detect and resolve numerical discrepancies between GPU and NPU hardware stacks.</p>
+                
+                <ul><li>NumericBridge uses autonomous agents to reproduce, diagnose, and fix numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning.</li><li>The community knowledge base currently holds 1,109 public evaluation cases and 677 documented issues.</li><li>A checkpoint loading fix in Transformers version 5.24.1 improved GPU to NPU top-1 agreement from 2 out of 32 to 31 out of 32.</li></ul>
+                
+            </div>
+        </article>
+        
+        <article class="band-item">
+            <div class="band-score">8.38</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.39241" target="_blank" rel="noopener">SteerGen Framework for LLM Agents</a></h3>
+            <p class="credit">
+                AI Research &middot; Hugging Face Papers
+                <span class="old"> &middot; 365d old</span>
+            </p>
+            <div class="story-body">
+                <p>University of Illinois at Urbana-Champaign researchers developed SteerGen, utilizing a declarative policy language called write-once temporal data logic to prevent LLM agent deadlocks and improve task-completion accuracy.</p>
+                
+                <ul><li>SteerGen introduces WO-TDL (write-once temporal data logic), a declarative policy language extending linear temporal logic with data dependencies across tool calls.</li><li>The symbolic monitoring engine checks whether a proposed action preserves the possibility of a policy-compliant completion before the agent commits.</li><li>When an action fails, the system generates actionable feedback including alternative arguments and prerequisite action sequences.</li></ul>
+                
+            </div>
+        </article>
+        
+    </section>
+    
+
+    
+    
+    <section class="tail">
+        
+        <div class="tail-row">
+            <span class="tail-rank">7.67</span>
+            <span class="tail-title">
+                <a class="title-link" href="https://huggingface.co/papers/2612.34357" target="_blank" rel="noopener">Angle-Scheduled Muon Optimizer</a>
+                <p>Angle-Scheduled Muon improves language modeling and image classification training velocity by replacing implicit step decay with an explicit schedule based on weight norms.</p>
+            </span>
+            <span class="tail-src">Hugging Face Papers</span>
+        </div>
+        
+        <div class="tail-row">
+            <span class="tail-rank">7.37</span>
+            <span class="tail-title">
+                <a class="title-link" href="https://huggingface.co/papers/2612.37610" target="_blank" rel="noopener">Talk2Switch and SHINE for Robot Evolving User Intent</a>
+                <p>Researchers introduced Talk2Switch for non-reset task switching and spoken interactions, paired with the SHINE agent harness to increase instruction success significantly using role-specific prompts and a fine-tuned executor.</p>
+            </span>
+            <span class="tail-src">Hugging Face Papers</span>
+        </div>
+        
+    </section>
+    
+
     
 
     
@@ -375,11 +479,14 @@
     <footer class="colophon">
         <span>
             
-            0 on this page &middot; below signal 5 dropped
+            14 feeds polled &middot; 11 answered &middot; 
+            5 analysed &middot; 
             
+            5 on this page &middot; below signal 5 dropped
+            <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-27</span>
+        <span>Built 2026-12-28</span>
     </footer>
 
 </div>
