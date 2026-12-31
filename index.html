@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-30</title>
+    <title>Alpha Forge &mdash; 2026-12-31</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,7 +354,7 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-30</b><br>
+            <b>2026-12-31</b><br>
             5 of 6 cleared
         </div>
     </header>
@@ -365,8 +365,8 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>When Agents Can Rewrite Model Weights</h2>
-            <div class="score">9.22<small>Ranked</small></div>
+            <h2>WoRV-0 Robot Control Model</h2>
+            <div class="score">8.38<small>Ranked</small></div>
         </div>
 
         <div class="lead-rule"></div>
@@ -374,34 +374,34 @@
         <p class="credit">
             AI Research
              &middot; Hugging Face Papers
-             &middot; 30 Dec
-            <span class="old"> &middot; 365 days old</span>
-             &middot; signal 9.0/10
+             &middot; 29 Dec
+            <span class="old"> &middot; 367 days old</span>
+             &middot; signal 8.0/10
         </p>
 
-        <p class="deck">Coding agents can improve large language models by directly editing model weights without gradients, repairing reinforcement learning faults and restructuring architectures.</p>
+        <p class="deck">Researchers released WoRV-0, a 9B parameter vision-language model trained on 26K simulated demonstrations that controls robots via text commands using Adaptive Keypose.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Direct weight editing provides an alternative to training data manipulation for steering model behavior and repairing damaged reinforcement learning checkpoints in place. This capability allows agents to fix specific neural faults without rolling back entire training runs.</p>
+            <p>Robot control models achieve high success rates using text-based action representations trained entirely in simulation with a fraction of the compute required by prior systems. This removes the teleoperation bottleneck for physical AI development.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>GPT-6.3 achieved 95.6% gated compliance by writing five persistent rules directly into model weights.</li><li>Editing a single untied end-of-sequence row of about 1000 parameters cut post-answer restarts from 86.6% down to 2.1%.</li><li>Agents converted a dense Qwen3.5-4B model into a 50% active hardware sparse mixture-of-experts with 1.17x A100 speedup without gradient steps.</li><li>Frozen vision and speech encoders were attached to text-only backbones with zero gradient steps, achieving 81.7% visual POPE accuracy.</li></ul>
+            <ul><li>WoRV-0 is a compact 9B vision-language model trained to remember, reason, and act in simulation.</li><li>It uses Adaptive Keypose, a text-based action representation that specifies movement commands and feedback intervals.</li><li>Training requires 401 H200 GPU-hours across 26K simulated demonstrations, using about 1/82 of the robot training compute of PEAR.</li><li>The model achieves 93.1% success on RoboMME and 71.5% success on LIBERO-PRO.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Read arXiv paper 2612.44245 to inspect the gradient-free weight editing benchmarks.</li></ul>
+            <ul><li>Clone the repository at https://github.com/worv-ai/worv-0 to inspect the model code.</li><li>Read the paper on arXiv under ID 2612.47164.</li><li>Download the model weights from worv-ai/WoRV-0-9B on Hugging Face.</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2612.44245" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://huggingface.co/papers/2612.47164" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -411,30 +411,30 @@
         
         <article class="band-item">
             <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.47147" target="_blank" rel="noopener">PixelWorld: Physically Consistent Video Generation via LLM Pixel Programming</a></h3>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.48994" target="_blank" rel="noopener">Omni Agents' Last Exam Benchmark</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 730d old</span>
+                <span class="old"> &middot; 366d old</span>
             </p>
             <div class="story-body">
-                <p>PixelWorld uses large language models to write and execute Python code that computes scene dynamics and outputs raw RGB frames directly.</p>
+                <p>Researchers introduced Omni Agents' Last Exam, a benchmark featuring 88 long-horizon audio-visual tasks across 8 professional domains to test autonomous agents inside a 5-hour GPU environment with 24 local specialist models.</p>
                 
-                <ul><li>PixelWorld is a training-free framework where LLMs compute scene dynamics and output raw RGB frames directly.</li><li>The approach bypasses external physics engines, 3D renderers, and diffusion models entirely.</li><li>Tested across 9 benchmarks, PixelWorld paired with GPT-6.3-Astra outperforms standard diffusion and hybrid baselines.</li></ul>
+                <ul><li>Omni Agents' Last Exam tests agents across 65 CLI and 23 GUI tasks using 379 videos and 995 audio files.</li><li>The evaluation environment includes professional tools like Blender, REAPER, FFmpeg, and Playwright paired with isolated host verifiers.</li><li>Claude Opus 5.6 scored highest with an average of 62.34 out of 100, while GPT-6.3 Astra scored 59.30.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
-            <div class="band-score">7.67</div>
-            <h3><a class="title-link" href="https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/" target="_blank" rel="noopener">GitHub Alternatives for the AI Era</a></h3>
+            <div class="band-score">8.38</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.47191" target="_blank" rel="noopener">PreciseGen Image Generation and Editing</a></h3>
             <p class="credit">
-                Software Engineering &middot; Pragmatic Engineer
-                
+                AI Research &middot; Hugging Face Papers
+                <span class="old"> &middot; 732d old</span>
             </p>
             <div class="story-body">
-                <p>GitHub availability struggles under agentic workloads, prompting the rise of alternative forges like Entire, Anthropic Scion, and OpenAI Pando.</p>
+                <p>PreciseGen uses a Plan-and-Execute framework with Region-Aware Routing Attention and Boundary-Aligned RoPE to achieve fine-grained image generation and editing in unified multimodal models.</p>
                 
-                <ul><li>GitHub reliability dipped below 95% availability due to the surge in agent-generated code.</li><li>Entire is a new git forge founded by former GitHub CEO Thomas Dohmke, supporting over 400 pushes per second.</li><li>Anthropic and OpenAI built custom internal source control systems named Scion and Pando to handle their own agentic workloads.</li></ul>
+                <ul><li>PreciseGen uses an understanding tower to construct an explicit object-level plan containing bounding box coordinates and captions.</li><li>Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned bounding box during joint attention.</li><li>Boundary-Aligned RoPE shifts RoPE position indices of boundary tokens to box edges to inject precise boundary information without adding trainable parameters.</li></ul>
                 
             </div>
         </article>
@@ -447,19 +447,19 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">7.6</span>
+            <span class="tail-rank">7.52</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.45409" target="_blank" rel="noopener">YiMu: Real-Time Audiovisual Avatar Generation</a>
-                <p>Huawei researchers released YiMu v1, an interactive video generation model that creates real-time avatars with synchronized speech and movement from text instructions.</p>
+                <a class="title-link" href="https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/" target="_blank" rel="noopener">AI Impact on Software Engineering Essays</a>
+                <p>An essay collection by over 80 software engineers examines how AI agents altered daily workflows, team structures, and code volume in 2026.</p>
             </span>
-            <span class="tail-src">Hugging Face Papers</span>
+            <span class="tail-src">Pragmatic Engineer</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">7.6</span>
+            <span class="tail-rank">7.37</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.43788" target="_blank" rel="noopener">Ruler-SI: Adaptive Validation for Agent Self-Improvement</a>
-                <p>Ruler-SI is a validation framework that adaptively allocates evaluation budgets based on noise and score differences, reducing token waste in agent self-improvement.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.45391" target="_blank" rel="noopener">Reelvolve Code-Video Agents</a>
+                <p>Reelvolve uses controlled experiments and hierarchical program evolution to automatically balance control between 3D code and video generation models.</p>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
@@ -474,9 +474,9 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">7.15</span>
+            <span class="tail-rank">6.85</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.45443" target="_blank" rel="noopener">HandCrafter: Monocular 3D Hand Motion Reconstruction</a>
+                <a class="title-link" href="https://huggingface.co/papers/2612.47620" target="_blank" rel="noopener">LYNIC Medical World Model</a>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
@@ -499,7 +499,7 @@
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-30</span>
+        <span>Built 2026-12-31</span>
     </footer>
 
 </div>
