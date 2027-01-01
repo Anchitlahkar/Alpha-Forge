@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2026-12-31</title>
+    <title>Alpha Forge &mdash; 2027-01-01</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,7 +354,7 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2026-12-31</b><br>
+            <b>2027-01-01</b><br>
             5 of 6 cleared
         </div>
     </header>
@@ -365,43 +365,43 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>WoRV-0 Robot Control Model</h2>
-            <div class="score">8.38<small>Ranked</small></div>
+            <h2>Sebastian Raschka's Analysis of 2026 Open-Weight LLMs</h2>
+            <div class="score">8.52<small>Ranked</small></div>
         </div>
 
         <div class="lead-rule"></div>
 
         <p class="credit">
             AI Research
-             &middot; Hugging Face Papers
-             &middot; 29 Dec
-            <span class="old"> &middot; 367 days old</span>
+             &middot; Ahead of AI
+             &middot; 31 Dec
+            
              &middot; signal 8.0/10
         </p>
 
-        <p class="deck">Researchers released WoRV-0, a 9B parameter vision-language model trained on 26K simulated demonstrations that controls robots via text commands using Adaptive Keypose.</p>
+        <p class="deck">Sebastian Raschka analyzes 98 major open-weight LLM releases from 2026, tracking performance gaps against proprietary models and dissecting architectural efficiency shifts like grouped-query attention.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Robot control models achieve high success rates using text-based action representations trained entirely in simulation with a fraction of the compute required by prior systems. This removes the teleoperation bottleneck for physical AI development.</p>
+            <p>Open-weight models lag proprietary frontrunners by roughly four months while offering dramatic cost advantages for local inference and automated agent workflows. Architecture optimizations focus heavily on KV cache reduction through grouped-query attention and sliding windows to make local execution viable on standard hardware.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>WoRV-0 is a compact 9B vision-language model trained to remember, reason, and act in simulation.</li><li>It uses Adaptive Keypose, a text-based action representation that specifies movement commands and feedback intervals.</li><li>Training requires 401 H200 GPU-hours across 26K simulated demonstrations, using about 1/82 of the robot training compute of PEAR.</li><li>The model achieves 93.1% success on RoboMME and 71.5% success on LIBERO-PRO.</li></ul>
+            <ul><li>Open-weight models trail proprietary options by an average of three to six months based on the Artificial Analysis Progress Index.</li><li>Grouped-query attention appears in 65.5 percent of tracked 2026 model architectures, drastically lowering key-value cache memory footprints.</li><li>Models like Qwen3.8 27B and Muse Glimmer 1.5 run locally on consumer hardware like a 48 GB MacBook Pro while matching older frontier performance.</li><li>Inference costs for efficient open options like DeepSeek V4.1 Flash run about six times cheaper per coding task than comparable top-tier open alternatives.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Clone the repository at https://github.com/worv-ai/worv-0 to inspect the model code.</li><li>Read the paper on arXiv under ID 2612.47164.</li><li>Download the model weights from worv-ai/WoRV-0-9B on Hugging Face.</li></ul>
+            <ul><li>Clone Sebastian Raschka's LLM Architecture Gallery repository.</li><li>Read the post Understanding and Coding the KV Cache in LLMs from Scratch.</li><li>Check the Artificial Analysis Progress Index v1 scores.</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://huggingface.co/papers/2612.47164" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -410,31 +410,31 @@
     <section class="band">
         
         <article class="band-item">
-            <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.48994" target="_blank" rel="noopener">Omni Agents' Last Exam Benchmark</a></h3>
+            <div class="band-score">8.45</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.51192" target="_blank" rel="noopener">DreamOne Self-Improving World-Action Models for Robotics</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 366d old</span>
+                
             </p>
             <div class="story-body">
-                <p>Researchers introduced Omni Agents' Last Exam, a benchmark featuring 88 long-horizon audio-visual tasks across 8 professional domains to test autonomous agents inside a 5-hour GPU environment with 24 local specialist models.</p>
+                <p>Researchers introduced DreamOne, a test-time self-improvement framework using world-action models to generate and evaluate future video trajectories for robotic manipulation without requiring action labels.</p>
                 
-                <ul><li>Omni Agents' Last Exam tests agents across 65 CLI and 23 GUI tasks using 379 videos and 995 audio files.</li><li>The evaluation environment includes professional tools like Blender, REAPER, FFmpeg, and Playwright paired with isolated host verifiers.</li><li>Claude Opus 5.6 scored highest with an average of 62.34 out of 100, while GPT-6.3 Astra scored 59.30.</li></ul>
+                <ul><li>DreamOne uses world-action models to generate imagined future trajectories for unseen tasks.</li><li>Multimodal understanding evaluates and selects successful video rollouts instead of physical execution.</li><li>Selected videos drive test-time finetuning, improving robotic generalization without extra action demonstrations.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
             <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.47191" target="_blank" rel="noopener">PreciseGen Image Generation and Editing</a></h3>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.44359" target="_blank" rel="noopener">webProgramBench Benchmark for Coding Agents</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
-                <span class="old"> &middot; 732d old</span>
+                
             </p>
             <div class="story-body">
-                <p>PreciseGen uses a Plan-and-Execute framework with Region-Aware Routing Attention and Boundary-Aligned RoPE to achieve fine-grained image generation and editing in unified multimodal models.</p>
+                <p>Researchers introduced webProgramBench, a benchmark testing whether large language models can reconstruct live applications from scratch via black-box interaction.</p>
                 
-                <ul><li>PreciseGen uses an understanding tower to construct an explicit object-level plan containing bounding box coordinates and captions.</li><li>Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned bounding box during joint attention.</li><li>Boundary-Aligned RoPE shifts RoPE position indices of boundary tokens to box edges to inject precise boundary information without adding trainable parameters.</li></ul>
+                <ul><li>webProgramBench tests agents on 40 real-world applications spanning six domains with 18,510,582 lines of reference code.</li><li>A cross-layer verification protocol checks interface, service, and persistence behavior to block frontend mocks.</li><li>The evaluation suite includes 14,302 executable tests with 526,229 assertions.</li></ul>
                 
             </div>
         </article>
@@ -447,19 +447,19 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">7.52</span>
+            <span class="tail-rank">8.38</span>
             <span class="tail-title">
-                <a class="title-link" href="https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/" target="_blank" rel="noopener">AI Impact on Software Engineering Essays</a>
-                <p>An essay collection by over 80 software engineers examines how AI agents altered daily workflows, team structures, and code volume in 2026.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.48314" target="_blank" rel="noopener">UniPR Compiling Omni-Modality via Unified Programmatic Representation</a>
+                <p>Researchers from the National University of Singapore introduced UniPR, using a shared executable program to align multimodal understanding and generation.</p>
             </span>
-            <span class="tail-src">Pragmatic Engineer</span>
+            <span class="tail-src">Hugging Face Papers</span>
         </div>
         
         <div class="tail-row">
-            <span class="tail-rank">7.37</span>
+            <span class="tail-rank">8.22</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.45391" target="_blank" rel="noopener">Reelvolve Code-Video Agents</a>
-                <p>Reelvolve uses controlled experiments and hierarchical program evolution to automatically balance control between 3D code and video generation models.</p>
+                <a class="title-link" href="https://huggingface.co/papers/2612.47935" target="_blank" rel="noopener">Reflex-RUA Fast and Cost-Effective Robot Use Agents</a>
+                <p>Reflex-RUA uses a fast-slow mixture-of-policies and a learnable wrapper to reduce the cost and latency of vision-language model controlled robots.</p>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
@@ -474,9 +474,9 @@
     <section class="tail">
         
         <div class="tail-row">
-            <span class="tail-rank">6.85</span>
+            <span class="tail-rank">7.52</span>
             <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.47620" target="_blank" rel="noopener">LYNIC Medical World Model</a>
+                <a class="title-link" href="https://huggingface.co/papers/2612.49296" target="_blank" rel="noopener">Dropout Forcing for Minute-Scale Video Generation</a>
             </span>
             <span class="tail-src">Hugging Face Papers</span>
         </div>
@@ -499,7 +499,7 @@
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2026-12-31</span>
+        <span>Built 2027-01-01</span>
     </footer>
 
 </div>
