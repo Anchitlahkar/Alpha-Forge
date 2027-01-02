@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alpha Forge &mdash; 2027-01-01</title>
+    <title>Alpha Forge &mdash; 2027-01-02</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230D0D0C'/><rect x='2' y='6' width='12' height='4' fill='%23F0442A'/></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,8 +354,8 @@
     <header class="masthead">
         <h1 class="wordmark"><span class="bar"></span>Alpha Forge</h1>
         <div class="dateline">
-            <b>2027-01-01</b><br>
-            5 of 6 cleared
+            <b>2027-01-02</b><br>
+            3 of 3 cleared
         </div>
     </header>
 
@@ -365,43 +365,43 @@
     
     <article class="lead">
         <div class="lead-head">
-            <h2>Sebastian Raschka's Analysis of 2026 Open-Weight LLMs</h2>
-            <div class="score">8.52<small>Ranked</small></div>
+            <h2>MetaEnv AI Framework</h2>
+            <div class="score">8.38<small>Ranked</small></div>
         </div>
 
         <div class="lead-rule"></div>
 
         <p class="credit">
             AI Research
-             &middot; Ahead of AI
-             &middot; 31 Dec
+             &middot; Hugging Face Papers
+             &middot; 1 Jan
             
              &middot; signal 8.0/10
         </p>
 
-        <p class="deck">Sebastian Raschka analyzes 98 major open-weight LLM releases from 2026, tracking performance gaps against proprietary models and dissecting architectural efficiency shifts like grouped-query attention.</p>
+        <p class="deck">Researchers introduce MetaEnv, a framework designed to optimize human-oriented environments for AI agents through experience transfer and environment-specific adapters.</p>
 
         <div class="story-body">
             
             <h4>So what</h4>
-            <p>Open-weight models lag proprietary frontrunners by roughly four months while offering dramatic cost advantages for local inference and automated agent workflows. Architecture optimizations focus heavily on KV cache reduction through grouped-query attention and sliding windows to make local execution viable on standard hardware.</p>
+            <p>Modifying agent environments instead of retraining models offers a new path for scaling agent capability. Without environment-level adaptation, agents remain bottlenecked by interfaces designed solely for human perception and motor limits.</p>
             
 
             
             <h4>Key points</h4>
-            <ul><li>Open-weight models trail proprietary options by an average of three to six months based on the Artificial Analysis Progress Index.</li><li>Grouped-query attention appears in 65.5 percent of tracked 2026 model architectures, drastically lowering key-value cache memory footprints.</li><li>Models like Qwen3.8 27B and Muse Glimmer 1.5 run locally on consumer hardware like a 48 GB MacBook Pro while matching older frontier performance.</li><li>Inference costs for efficient open options like DeepSeek V4.1 Flash run about six times cheaper per coding task than comparable top-tier open alternatives.</li></ul>
+            <ul><li>Agentic World Optimization adapts human-oriented environments to fit agent capabilities and constraints.</li><li>MetaEnv uses shared human-centered conventions to transfer adaptation experience across different environments.</li><li>The framework combines general principles with local exploration to build environment-specific adapters.</li></ul>
             
 
             
             <h4>Worth doing</h4>
-            <ul><li>Clone Sebastian Raschka's LLM Architecture Gallery repository.</li><li>Read the post Understanding and Coding the KV Cache in LLMs from Scratch.</li><li>Check the Artificial Analysis Progress Index v1 scores.</li></ul>
+            <ul><li>Read arxiv.org/abs/2612.39189</li></ul>
             
 
             
         </div>
 
         
-        <a class="read" href="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
+        <a class="read" href="https://huggingface.co/papers/2612.39189" target="_blank" rel="noopener">Read it <span class="arrow">&rarr;</span></a>
         
     </article>
 
@@ -410,31 +410,31 @@
     <section class="band">
         
         <article class="band-item">
-            <div class="band-score">8.45</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.51192" target="_blank" rel="noopener">DreamOne Self-Improving World-Action Models for Robotics</a></h3>
+            <div class="band-score">8.38</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.49973" target="_blank" rel="noopener">ABForge LLM Training for Ablation Design</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
                 
             </p>
             <div class="story-body">
-                <p>Researchers introduced DreamOne, a test-time self-improvement framework using world-action models to generate and evaluate future video trajectories for robotic manipulation without requiring action labels.</p>
+                <p>ABForge-8B utilizes Supervised Fine-Tuning and GRPO trained on ablation traces from over 80,000 papers to identify ablation objectives and synthesize controlled experimental comparisons.</p>
                 
-                <ul><li>DreamOne uses world-action models to generate imagined future trajectories for unseen tasks.</li><li>Multimodal understanding evaluates and selects successful video rollouts instead of physical execution.</li><li>Selected videos drive test-time finetuning, improving robotic generalization without extra action demonstrations.</li></ul>
+                <ul><li>ABForge trains Qwen-3-8B using supervised fine-tuning followed by group relative policy optimization on 80,327 reconstructed paper ablations.</li><li>The training pipeline uses an audit loop where a generator drafts answers from task inputs and an auditor critiques them using full paper contexts.</li><li>On a 200-instance subset of Ablation-Eval, objective identification scores rise from 45.8 to 59.2 and experiment synthesis scores rise from 51.8 to 67.8.</li></ul>
                 
             </div>
         </article>
         
         <article class="band-item">
-            <div class="band-score">8.38</div>
-            <h3><a class="title-link" href="https://huggingface.co/papers/2612.44359" target="_blank" rel="noopener">webProgramBench Benchmark for Coding Agents</a></h3>
+            <div class="band-score">7.37</div>
+            <h3><a class="title-link" href="https://huggingface.co/papers/2612.48539" target="_blank" rel="noopener">ReconViaGen-Agent for 3D Scene Reconstruction</a></h3>
             <p class="credit">
                 AI Research &middot; Hugging Face Papers
                 
             </p>
             <div class="story-body">
-                <p>Researchers introduced webProgramBench, a benchmark testing whether large language models can reconstruct live applications from scratch via black-box interaction.</p>
+                <p>ReconViaGen-Agent combines a specialized 3D mesh generator with coding agents to enable the reconstruction of editable indoor scenes from RGB-D inputs.</p>
                 
-                <ul><li>webProgramBench tests agents on 40 real-world applications spanning six domains with 18,510,582 lines of reference code.</li><li>A cross-layer verification protocol checks interface, service, and persistence behavior to block frontend mocks.</li><li>The evaluation suite includes 14,302 executable tests with 526,229 assertions.</li></ul>
+                <ul><li>ReconViaGen-Agent improves open-weight vision-language models without changing their weights.</li><li>ReconSceneNet provides 61,062 paired RGB-D observations and meshes across 1,000 indoor scenes for training object placement.</li><li>ReconViaGen-Occ generates posed meshes from RGB-D views to handle rigid free-form objects.</li></ul>
                 
             </div>
         </article>
@@ -444,44 +444,9 @@
 
     
     
-    <section class="tail">
-        
-        <div class="tail-row">
-            <span class="tail-rank">8.38</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.48314" target="_blank" rel="noopener">UniPR Compiling Omni-Modality via Unified Programmatic Representation</a>
-                <p>Researchers from the National University of Singapore introduced UniPR, using a shared executable program to align multimodal understanding and generation.</p>
-            </span>
-            <span class="tail-src">Hugging Face Papers</span>
-        </div>
-        
-        <div class="tail-row">
-            <span class="tail-rank">8.22</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.47935" target="_blank" rel="noopener">Reflex-RUA Fast and Cost-Effective Robot Use Agents</a>
-                <p>Reflex-RUA uses a fast-slow mixture-of-policies and a learnable wrapper to reduce the cost and latency of vision-language model controlled robots.</p>
-            </span>
-            <span class="tail-src">Hugging Face Papers</span>
-        </div>
-        
-    </section>
-    
 
     
 
-    
-    <h2 class="rubric">Also cleared <span class="n">1</span></h2>
-    <section class="tail">
-        
-        <div class="tail-row">
-            <span class="tail-rank">7.52</span>
-            <span class="tail-title">
-                <a class="title-link" href="https://huggingface.co/papers/2612.49296" target="_blank" rel="noopener">Dropout Forcing for Minute-Scale Video Generation</a>
-            </span>
-            <span class="tail-src">Hugging Face Papers</span>
-        </div>
-        
-    </section>
     
 
     <h2 class="rubric">This week, joined up</h2>
@@ -493,13 +458,13 @@
         <span>
             
             14 feeds polled &middot; 11 answered &middot; 
-            6 analysed &middot; 
+            5 analysed &middot; 
             
-            6 on this page &middot; below signal 5 dropped
+            3 on this page &middot; below signal 5 dropped
             <br>No answer: Import AI, Quantum Zeitgeist, arXiv quant-ph.
             
         </span>
-        <span>Built 2027-01-01</span>
+        <span>Built 2027-01-02</span>
     </footer>
 
 </div>
